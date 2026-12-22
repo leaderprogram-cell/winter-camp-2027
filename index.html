@@ -1,0 +1,2535 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 寒假班招生與報名 | 拾光學苑（示範範本）</title>
+  <meta name="description" content="2027 年寒假班（1/21–2/10）正式招生中，避開農曆春節連假，提供國小至國中多元寒假營隊與先修課程、互動梯次行事曆與線上報名。" />
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #FAF7F2;
+      --content: #FAF7F2;
+      --card: #FFFFFF;
+      --border: #E5DED2;
+      --card-border: #E5DED2;
+      --foreground: #1F2924;
+      --muted-foreground: #5C6861;
+      --primary: #1F5E5B;
+      --primary-foreground: #FFFFFF;
+      --secondary: #EFE9DE;
+      --secondary-foreground: #2A352F;
+      --accent: #C66A46;
+      --link: #1F5E5B;
+      --success: #2B7A57;
+      --warning: #C07A22;
+      --error: #B8423B;
+      --chart-1: #C66A46;
+      --chart-2: #4A7A96;
+      --font-sans: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --background: #141816;
+        --content: #141816;
+        --card: #1C221F;
+        --border: #2D3631;
+        --card-border: #2D3631;
+        --foreground: #EDF1EE;
+        --muted-foreground: #A2AEA7;
+        --primary: #4DA39E;
+        --primary-foreground: #0D1918;
+        --secondary: #262F2A;
+        --secondary-foreground: #E2E8E4;
+        --accent: #E08A67;
+        --link: #6CC0BB;
+        --success: #4CAE82;
+        --warning: #E0A24B;
+        --error: #E06B65;
+        --chart-1: #E08A67;
+        --chart-2: #6EA4C4;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: var(--font-sans); scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--font-sans); background-color: var(--background); color: var(--foreground); font-size: 16px; }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    ul { list-style: none; padding: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { background: transparent; border: 0; padding: 0; cursor: pointer; }
+    svg { display: block; }
+    table { border-collapse: collapse; }
+    ::placeholder { color: var(--muted-foreground); opacity: 0.72; }
+
+    /* Layout & Display */
+    .block { display: block; }
+    .hidden { display: none; }
+    .flex { display: flex; }
+    .inline-flex { display: inline-flex; }
+    .grid { display: grid; }
+    .flex-1 { flex: 1 1 0%; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .shrink-0 { flex-shrink: 0; }
+    .items-start { align-items: flex-start; }
+    .items-center { align-items: center; }
+    .items-baseline { align-items: baseline; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .justify-end { justify-content: flex-end; }
+    .self-start { align-self: flex-start; }
+    .align-top { vertical-align: top; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-7 { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+
+    /* Positioning */
+    .sticky { position: sticky; }
+    .fixed { position: fixed; }
+    .inset-0 { inset: 0; }
+    .top-0 { top: 0; }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
+
+    /* Sizing */
+    .w-full { width: 100%; }
+    .w-1\.5 { width: 0.375rem; }
+    .w-2\.5 { width: 0.625rem; }
+    .w-4 { width: 1rem; }
+    .w-9 { width: 2.25rem; }
+    .w-28 { width: 7rem; }
+    .w-36 { width: 9rem; }
+    .w-40 { width: 10rem; }
+    .w-44 { width: 11rem; }
+    .h-auto { height: auto; }
+    .h-full { height: 100%; }
+    .h-1\.5 { height: 0.375rem; }
+    .h-2\.5 { height: 0.625rem; }
+    .h-4 { height: 1rem; }
+    .h-5 { height: 1.25rem; }
+    .h-9 { height: 2.25rem; }
+    .h-16 { height: 4rem; }
+    .min-w-0 { min-width: 0; }
+    .min-w-\[300px\] { min-width: 300px; }
+    .min-w-\[680px\] { min-width: 680px; }
+    .min-h-\[52px\] { min-height: 52px; }
+    .min-h-\[140px\] { min-height: 140px; }
+    .max-h-\[85vh\] { max-height: 85vh; }
+    .max-h-\[88vh\] { max-height: 88vh; }
+    .max-w-lg { max-width: 32rem; }
+    .max-w-2xl { max-width: 42rem; }
+    .max-w-3xl { max-width: 48rem; }
+    .max-w-6xl { max-width: 72rem; }
+
+    /* Spacing */
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .ml-1 { margin-left: 0.25rem; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-2 { margin-top: 0.5rem; }
+    .mt-10 { margin-top: 2.5rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-1\.5 { margin-bottom: 0.375rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-3 { margin-bottom: 0.75rem; }
+    .mb-5 { margin-bottom: 1.25rem; }
+    .p-1\.5 { padding: 0.375rem; }
+    .p-2\.5 { padding: 0.625rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
+    .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+    .py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pt-3 { padding-top: 0.75rem; }
+    .pt-4 { padding-top: 1rem; }
+    .pt-8 { padding-top: 2rem; }
+    .pb-1 { padding-bottom: 0.25rem; }
+    .pb-2 { padding-bottom: 0.5rem; }
+    .pb-3 { padding-bottom: 0.75rem; }
+    .pb-4 { padding-bottom: 1rem; }
+    .pr-3 { padding-right: 0.75rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .gap-5 { gap: 1.25rem; }
+    .gap-6 { gap: 1.5rem; }
+    .gap-8 { gap: 2rem; }
+    .space-y-1 > :not(:first-child) { margin-top: 0.25rem; }
+    .space-y-1\.5 > :not(:first-child) { margin-top: 0.375rem; }
+    .space-y-2 > :not(:first-child) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not(:first-child) { margin-top: 0.625rem; }
+    .space-y-3 > :not(:first-child) { margin-top: 0.75rem; }
+    .space-y-4 > :not(:first-child) { margin-top: 1rem; }
+    .space-y-5 > :not(:first-child) { margin-top: 1.25rem; }
+    .space-y-6 > :not(:first-child) { margin-top: 1.5rem; }
+    .space-y-8 > :not(:first-child) { margin-top: 2rem; }
+    .scroll-mt-16 { scroll-margin-top: 4rem; }
+    .scroll-mt-24 { scroll-margin-top: 6rem; }
+
+    /* Overflow */
+    .overflow-hidden { overflow: hidden; }
+    .overflow-x-auto { overflow-x: auto; }
+    .overflow-y-auto { overflow-y: auto; }
+
+    /* Borders & Radius */
+    .border { border: 1px solid var(--border); }
+    .border-2 { border: 2px solid var(--border); }
+    .border-t { border-top: 1px solid var(--border); }
+    .border-b { border-bottom: 1px solid var(--border); }
+    .border-b-2 { border-bottom: 2px solid var(--border); }
+    .border-dashed { border-style: dashed; }
+    .border-collapse { border-collapse: collapse; }
+    .divide-y > :not(:first-child) { border-top: 1px solid var(--border); }
+    .border-\[var\(--border\)\] { border-color: var(--border); }
+    .border-\[var\(--primary\)\] { border-color: var(--primary); }
+    .border-\[var\(--primary\)\]\/35 { border-color: color-mix(in srgb, var(--primary) 35%, transparent); }
+    .border-\[var\(--success\)\]\/30 { border-color: color-mix(in srgb, var(--success) 30%, transparent); }
+    .border-\[var\(--success\)\]\/35 { border-color: color-mix(in srgb, var(--success) 35%, transparent); }
+    .border-\[var\(--warning\)\]\/35 { border-color: color-mix(in srgb, var(--warning) 35%, transparent); }
+    .border-\[var\(--error\)\]\/25 { border-color: color-mix(in srgb, var(--error) 25%, transparent); }
+    .rounded-sm { border-radius: 0.125rem; }
+    .rounded-md { border-radius: 0.375rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    /* Colors & Backgrounds */
+    .bg-\[var\(--background\)\] { background-color: var(--background); }
+    .bg-\[var\(--background\)\]\/95 { background-color: color-mix(in srgb, var(--background) 92%, transparent); }
+    .bg-\[var\(--card\)\] { background-color: var(--card); }
+    .bg-\[var\(--primary\)\] { background-color: var(--primary); }
+    .bg-\[var\(--primary\)\]\/8 { background-color: color-mix(in srgb, var(--primary) 8%, transparent); }
+    .bg-\[var\(--primary\)\]\/12 { background-color: color-mix(in srgb, var(--primary) 12%, transparent); }
+    .bg-\[var\(--primary\)\]\/15 { background-color: color-mix(in srgb, var(--primary) 15%, transparent); }
+    .bg-\[var\(--primary\)\]\/18 { background-color: color-mix(in srgb, var(--primary) 18%, transparent); }
+    .bg-\[var\(--secondary\)\] { background-color: var(--secondary); }
+    .bg-\[var\(--secondary\)\]\/45 { background-color: color-mix(in srgb, var(--secondary) 45%, transparent); }
+    .bg-\[var\(--success\)\] { background-color: var(--success); }
+    .bg-\[var\(--success\)\]\/8 { background-color: color-mix(in srgb, var(--success) 8%, transparent); }
+    .bg-\[var\(--success\)\]\/12 { background-color: color-mix(in srgb, var(--success) 12%, transparent); }
+    .bg-\[var\(--success\)\]\/15 { background-color: color-mix(in srgb, var(--success) 15%, transparent); }
+    .bg-\[var\(--success\)\]\/20 { background-color: color-mix(in srgb, var(--success) 20%, transparent); }
+    .bg-\[var\(--warning\)\] { background-color: var(--warning); }
+    .bg-\[var\(--warning\)\]\/12 { background-color: color-mix(in srgb, var(--warning) 12%, transparent); }
+    .bg-\[var\(--warning\)\]\/20 { background-color: color-mix(in srgb, var(--warning) 20%, transparent); }
+    .bg-\[var\(--error\)\]\/10 { background-color: color-mix(in srgb, var(--error) 10%, transparent); }
+    .bg-\[var\(--error\)\]\/12 { background-color: color-mix(in srgb, var(--error) 12%, transparent); }
+    .bg-black\/50 { background-color: rgba(0, 0, 0, 0.5); }
+
+    .text-\[var\(--foreground\)\] { color: var(--foreground); }
+    .text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+    .text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); }
+    .text-\[var\(--secondary-foreground\)\] { color: var(--secondary-foreground); }
+    .text-\[var\(--success\)\] { color: var(--success); }
+    .text-\[var\(--warning\)\] { color: var(--warning); }
+    .text-\[var\(--error\)\] { color: var(--error); }
+    .accent-\[var\(--primary\)\] { accent-color: var(--primary); }
+
+    /* Typography */
+    .text-xs { font-size: 0.75rem; line-height: 1.125rem; }
+    .text-sm { font-size: 0.875rem; line-height: 1.375rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
+    .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+    .text-3xl { font-size: 1.875rem; line-height: 2.3rem; }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .leading-none { line-height: 1; }
+    .leading-tight { line-height: 1.25; }
+    .leading-snug { line-height: 1.375; }
+    .leading-relaxed { line-height: 1.65; }
+    .tracking-tight { letter-spacing: -0.02em; }
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .text-right { text-align: right; }
+    .line-through { text-decoration: line-through; }
+    .whitespace-nowrap { white-space: nowrap; }
+    .whitespace-pre-line { white-space: pre-line; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .opacity-80 { opacity: 0.8; }
+
+    /* Effects & Interaction */
+    .cursor-pointer { cursor: pointer; }
+    .backdrop-blur { backdrop-filter: blur(8px); }
+    .backdrop-blur-xs { backdrop-filter: blur(4px); }
+    .ring-1 { box-shadow: 0 0 0 1px var(--primary); }
+    .transition-all { transition: all 0.2s ease; }
+    .transition-colors { transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease; }
+    .transition-opacity { transition: opacity 0.18s ease; }
+
+    .hover\:opacity-90:hover { opacity: 0.9; }
+    .hover\:text-\[var\(--foreground\)\]:hover { color: var(--foreground); }
+    .hover\:bg-\[var\(--secondary\)\]:hover { background-color: var(--secondary); }
+    .hover\:bg-\[var\(--secondary\)\]\/50:hover { background-color: color-mix(in srgb, var(--secondary) 50%, transparent); }
+    .hover\:bg-\[var\(--secondary\)\]\/60:hover { background-color: color-mix(in srgb, var(--secondary) 60%, transparent); }
+    .hover\:bg-\[var\(--primary\)\]\/20:hover { background-color: color-mix(in srgb, var(--primary) 20%, transparent); }
+    .hover\:bg-\[var\(--warning\)\]\/20:hover { background-color: color-mix(in srgb, var(--warning) 20%, transparent); }
+    .hover\:bg-\[var\(--success\)\]\/25:hover { background-color: color-mix(in srgb, var(--success) 25%, transparent); }
+    .hover\:border-\[var\(--muted-foreground\)\]\/45:hover { border-color: color-mix(in srgb, var(--muted-foreground) 45%, transparent); }
+    .focus\:outline-none:focus { outline: none; }
+    .focus\:ring-2:focus { box-shadow: 0 0 0 2px var(--primary); }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .sm\:inline { display: inline; }
+      .sm\:flex-row { flex-direction: row; }
+      .sm\:items-center { align-items: center; }
+      .sm\:items-end { align-items: flex-end; }
+      .sm\:items-start { align-items: flex-start; }
+      .sm\:self-center { align-self: center; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sm\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .sm\:col-span-4 { grid-column: span 4 / span 4; }
+      .sm\:col-span-8 { grid-column: span 8 / span 8; }
+      .sm\:w-64 { width: 16rem; }
+      .sm\:min-w-\[180px\] { min-width: 180px; }
+      .sm\:min-h-\[60px\] { min-height: 60px; }
+      .sm\:p-2 { padding: 0.5rem; }
+      .sm\:p-5 { padding: 1.25rem; }
+      .sm\:p-6 { padding: 1.5rem; }
+      .sm\:p-7 { padding: 1.75rem; }
+      .sm\:p-8 { padding: 2rem; }
+      .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .sm\:py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+      .sm\:pb-0 { padding-bottom: 0; }
+      .sm\:text-sm { font-size: 0.875rem; line-height: 1.375rem; }
+      .sm\:text-base { font-size: 1rem; line-height: 1.5rem; }
+      .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+      .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+      .sm\:text-3xl { font-size: 1.875rem; line-height: 2.3rem; }
+      .sm\:text-4xl { font-size: 2.25rem; line-height: 2.65rem; }
+      .sm\:text-right { text-align: right; }
+    }
+
+    @media (min-width: 768px) {
+      .md\:flex { display: flex; }
+      .md\:flex-row { flex-direction: row; }
+      .md\:items-end { align-items: flex-end; }
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+      .lg\:col-span-4 { grid-column: span 4 / span 4; }
+      .lg\:col-span-5 { grid-column: span 5 / span 5; }
+      .lg\:col-span-7 { grid-column: span 7 / span 7; }
+      .lg\:col-span-8 { grid-column: span 8 / span 8; }
+      .lg\:gap-12 { gap: 3rem; }
+      .lg\:text-5xl { font-size: 3rem; line-height: 1.18; }
+    }
+
+    /* Subtle depth on elevated cards */
+    #curriculumPaper, #worksheetPaper {
+      box-shadow: 0 2px 14px rgba(31, 41, 36, 0.05);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.25s ease;
+    }
+    .accordion-item[data-open="true"] .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    .accordion-chevron {
+      transition: transform 0.25s ease;
+    }
+    .accordion-item[data-open="true"] .accordion-chevron {
+      transform: rotate(180deg);
+    }
+    .cal-day-active {
+      outline: 2px solid var(--primary);
+      outline-offset: -2px;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in {
+      animation: fadeSlideUp 0.28s ease forwards;
+    }
+    .nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .nav-scroll {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .ws-line {
+      border-bottom: 1px dashed var(--border);
+      min-height: 2rem;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+      header, footer, .no-print, #courseModal, #adminModal, #regsModal {
+        display: none !important;
+      }
+      body.print-curriculum main > section:not(#curriculum),
+      body.print-worksheet main > section:not(#worksheets) {
+        display: none !important;
+      }
+      body.print-curriculum #curriculum,
+      body.print-worksheet #worksheets {
+        border: none !important;
+        padding: 0 !important;
+      }
+      #curriculumPaper, #worksheetPaper {
+        border: 1.5px solid #222222 !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+        color: #111111 !important;
+        border-radius: 6px !important;
+        padding: 18px !important;
+      }
+      #curriculumPaper *, #worksheetPaper * {
+        color: #111111 !important;
+        border-color: #999999 !important;
+      }
+      #worksheetPaper input, #worksheetPaper textarea, #worksheetPaper select {
+        background: #ffffff !important;
+        border-color: #666666 !important;
+      }
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-w-0">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 shrink-0">
+        <div class="w-9 h-9 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center font-semibold text-sm shrink-0">
+          <span id="brandInitial">拾</span>
+        </div>
+        <div class="min-w-0">
+          <div id="brandNameHeader" class="font-semibold text-sm sm:text-base leading-tight truncate">拾光學苑</div>
+          <div class="text-xs text-[var(--muted-foreground)] leading-tight">2027 寒假班</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm text-[var(--muted-foreground)]" aria-label="主導覽">
+        <a href="#calendar" class="hover:text-[var(--foreground)] transition-colors whitespace-nowrap">梯次行事曆</a>
+        <a href="#courses" class="hover:text-[var(--foreground)] transition-colors whitespace-nowrap">課程介紹</a>
+        <a href="#curriculum" class="hover:text-[var(--foreground)] transition-colors whitespace-nowrap">課程計劃</a>
+        <a href="#worksheets" class="hover:text-[var(--foreground)] transition-colors whitespace-nowrap">學習單</a>
+        <a href="#calculator" class="hover:text-[var(--foreground)] transition-colors whitespace-nowrap">費用試算</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="openAdminBtn" type="button" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs sm:text-sm font-medium transition-colors whitespace-nowrap">
+          編輯設定
+        </button>
+        <a href="#register" class="px-3.5 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 text-xs sm:text-sm font-medium transition-opacity whitespace-nowrap">
+          立即報名
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="border-b border-[var(--border)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-5 min-w-0">
+            <div class="inline-flex items-center gap-2 text-xs font-medium text-[var(--muted-foreground)] border-b border-[var(--border)] pb-1">
+              <span>民國 116 年</span>
+              <span>·</span>
+              <span id="heroTagText">寒假期間 1/21（四）– 2/10（三）</span>
+            </div>
+
+            <h1 id="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
+              2027 寒假班<br class="hidden sm:inline" /> 正式開放報名
+            </h1>
+
+            <p id="heroSubtitle" class="text-base sm:text-lg text-[var(--muted-foreground)] leading-relaxed max-w-2xl">
+              精準對應 2027 台灣中小學寒假行事曆，所有課程皆安排於農曆春節（2/4–2/10）前完成。小班制實作教學，並提供完整每日課程計劃與可列印互動學習單。
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#register" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 text-sm font-medium transition-opacity">
+                線上預約報名
+              </a>
+              <a href="#curriculum" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-sm font-medium transition-colors">
+                課程計劃
+              </a>
+              <a href="#worksheets" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-sm font-medium transition-colors">
+                互動學習單
+              </a>
+              <button id="openRegistrationsBtn" type="button" class="inline-flex items-center justify-center px-2 py-2.5 text-sm text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
+                已報名 (<span id="regCountBadge" class="tabular-nums">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <!-- Editorial Inline SVG Visual -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6">
+              <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] mb-3">
+                <span class="font-medium text-[var(--foreground)]">2027 寒假學習節奏</span>
+                <span class="tabular-nums">共 21 天</span>
+              </div>
+              <svg viewBox="0 0 360 220" class="w-full h-auto" role="img" aria-label="2027 寒假 21 天三梯次與春節連假時間分布圖">
+                <!-- Baseline -->
+                <line x1="20" y1="176" x2="340" y2="176" stroke="currentColor" stroke-opacity="0.18" stroke-width="1.5" />
+                <!-- Week labels -->
+                <text x="20" y="198" fill="currentColor" fill-opacity="0.6" font-size="12">1/21</text>
+                <text x="98" y="198" fill="currentColor" fill-opacity="0.6" font-size="12">1/25</text>
+                <text x="180" y="198" fill="currentColor" fill-opacity="0.6" font-size="12">2/1</text>
+                <text x="234" y="198" fill="currentColor" fill-opacity="0.6" font-size="12">2/4 春節</text>
+                <text x="308" y="198" fill="currentColor" fill-opacity="0.6" font-size="12">2/11</text>
+
+                <!-- Block 1: Warm-up -->
+                <rect x="20" y="96" width="52" height="68" rx="8" fill="var(--chart-1)" fill-opacity="0.18" stroke="var(--chart-1)" stroke-width="1.5" />
+                <text x="46" y="126" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">梯次一</text>
+                <text x="46" y="145" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-size="12">2日</text>
+
+                <!-- Block 2: Main 5-day -->
+                <rect x="82" y="42" width="88" height="122" rx="8" fill="var(--primary)" fill-opacity="0.9" />
+                <text x="126" y="94" text-anchor="middle" fill="var(--primary-foreground)" font-size="13" font-weight="600">梯次二</text>
+                <text x="126" y="114" text-anchor="middle" fill="var(--primary-foreground)" fill-opacity="0.9" font-size="12">五日主力營</text>
+                <text x="126" y="136" text-anchor="middle" fill="var(--primary-foreground)" fill-opacity="0.8" font-size="12">1/25–1/29</text>
+
+                <!-- Block 3: Pre-LNY 3-day -->
+                <rect x="180" y="70" width="46" height="94" rx="8" fill="var(--chart-2)" fill-opacity="0.2" stroke="var(--chart-2)" stroke-width="1.5" />
+                <text x="203" y="112" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">梯次三</text>
+                <text x="203" y="132" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-size="12">3日</text>
+
+                <!-- Block 4: LNY Break -->
+                <rect x="236" y="126" width="66" height="38" rx="8" fill="var(--warning)" fill-opacity="0.16" stroke="var(--warning)" stroke-dasharray="4 3" stroke-width="1.5" />
+                <text x="269" y="149" text-anchor="middle" fill="currentColor" font-size="12" font-weight="500">停課休館</text>
+
+                <!-- Marker: School Start -->
+                <line x1="318" y1="62" x2="318" y2="176" stroke="var(--success)" stroke-width="2" />
+                <circle cx="318" cy="62" r="4" fill="var(--success)" />
+                <text x="318" y="48" text-anchor="middle" fill="currentColor" font-size="12" font-weight="600">開學</text>
+              </svg>
+              <p class="text-xs text-[var(--muted-foreground)] mt-2 leading-relaxed">
+                示範內容已內建，點擊右上角「<span class="text-[var(--foreground)] font-medium">編輯設定</span>」即可即時更換機構名稱、早鳥折扣、截止日期與聯絡資訊。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Stats Row -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10 pt-8 border-t border-[var(--border)]">
+          <div>
+            <div class="text-xs text-[var(--muted-foreground)] mb-1">早鳥優惠截止</div>
+            <div id="statEarlyBird" class="text-xl font-semibold tabular-nums">1/10（日）享 88 折</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">舊生與兄弟姊妹另享加碼折扣</div>
+          </div>
+          <div>
+            <div class="text-xs text-[var(--muted-foreground)] mb-1">師生比例與班級規模</div>
+            <div class="text-xl font-semibold tabular-nums">1 : 6 小班制</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">每班上限 12 人，確保個別指導品質</div>
+          </div>
+          <div>
+            <div class="text-xs text-[var(--muted-foreground)] mb-1">上課時段安排</div>
+            <div class="text-xl font-semibold tabular-nums">09:00 – 16:30</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">可選上午班、下午班或全日託管含午休</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2027 Interactive Calendar Section -->
+    <section id="calendar" class="py-12 sm:py-16 border-b border-[var(--border)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">2027 寒假梯次行事曆</h2>
+            <p class="text-sm text-[var(--muted-foreground)] mt-1">點擊任一日期，查看當日的梯次課程與休館資訊。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--primary)]"></span>梯次授課日</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--warning)]"></span>農曆春節連假</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[var(--success)]"></span>開學日</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Calendar Grid -->
+          <div class="lg:col-span-8 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 overflow-x-auto">
+            <div class="min-w-[300px]">
+              <div class="grid grid-cols-7 gap-1.5 text-center text-xs font-medium text-[var(--muted-foreground)] pb-2 border-b border-[var(--border)]">
+                <div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div><div>日</div>
+              </div>
+              <div id="calendarGrid" class="grid grid-cols-7 gap-1.5 pt-3"></div>
+            </div>
+          </div>
+
+          <!-- Selected Date Details -->
+          <aside class="lg:col-span-4 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-4">
+            <div class="flex items-start justify-between gap-2 pb-3 border-b border-[var(--border)]">
+              <div>
+                <div class="text-xs text-[var(--muted-foreground)]">所選日期</div>
+                <div id="calDetailDate" class="text-xl font-bold tabular-nums mt-0.5">1/25（一）</div>
+              </div>
+              <span id="calDetailBadge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-[var(--primary)]/15 text-[var(--foreground)]">梯次二</span>
+            </div>
+            <div id="calDetailTitle" class="font-semibold text-base">五日主力營隊 Day 1</div>
+            <p id="calDetailDesc" class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              寒假最完整的一週！所有上午、下午與全日專題班皆同步開課，適合規劃連貫學習與作品製作。
+            </p>
+            <div id="calDetailSessions" class="space-y-2 pt-1 text-xs"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-12 sm:py-16 border-b border-[var(--border)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">2027 寒假熱門課程</h2>
+            <p class="text-sm text-[var(--muted-foreground)] mt-1">依年級與時段快速篩選，點擊「查看課表」瀏覽每日主題。</p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2 sm:items-center">
+            <div id="gradeFilters" class="flex items-center gap-1.5 overflow-x-auto nav-scroll pb-1 sm:pb-0">
+              <button type="button" data-grade="all" class="filter-grade px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)] whitespace-nowrap">全部年級</button>
+              <button type="button" data-grade="low" class="filter-grade px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] whitespace-nowrap">國小低中年級</button>
+              <button type="button" data-grade="high" class="filter-grade px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] whitespace-nowrap">國小高年級</button>
+              <button type="button" data-grade="junior" class="filter-grade px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] whitespace-nowrap">國中銜接</button>
+            </div>
+            <select id="slotFilter" aria-label="篩選上課時段" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)]">
+              <option value="all">全部時段</option>
+              <option value="上午">上午班 (09:00–12:00)</option>
+              <option value="下午">下午班 (13:30–16:30)</option>
+              <option value="全日">全日班 (09:00–16:30)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="courseGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        <div id="courseEmpty" class="hidden text-center py-12 text-sm text-[var(--muted-foreground)] border border-dashed border-[var(--border)] rounded-2xl">
+          目前沒有符合條件的課程，請試試調整年級或時段篩選。
+        </div>
+      </div>
+    </section>
+
+    <!-- Curriculum Plan Section (課程計劃) -->
+    <section id="curriculum" class="py-12 sm:py-16 border-b border-[var(--border)] scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 no-print">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">課程計劃總表</h2>
+            <p class="text-sm text-[var(--muted-foreground)] mt-1">完整列出每門課的教學目標、每日單元、活動重點、作品產出與準備材料，支援列印與匯出 CSV。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button id="exportCurriculumCsvBtn" type="button" class="px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors whitespace-nowrap">匯出 CSV</button>
+            <button id="printCurriculumBtn" type="button" class="px-3.5 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 text-xs font-medium transition-opacity whitespace-nowrap">列印課程計劃</button>
+          </div>
+        </div>
+
+        <!-- Course Selector Tabs -->
+        <div id="curriculumTabs" class="flex items-center gap-2 overflow-x-auto nav-scroll pb-1 no-print" role="tablist" aria-label="切換課程計劃"></div>
+
+        <!-- Printable Curriculum Sheet -->
+        <div id="curriculumPaper" class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-7 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-[var(--border)]">
+            <div class="space-y-1.5 min-w-0">
+              <div class="text-xs text-[var(--muted-foreground)]" id="currMeta"></div>
+              <h3 class="text-xl sm:text-2xl font-bold" id="currTitle"></h3>
+              <p class="text-sm text-[var(--muted-foreground)]" id="currGoal"></p>
+            </div>
+            <div class="shrink-0 flex flex-wrap gap-2 no-print">
+              <button id="currJumpWorksheetBtn" type="button" class="px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors">
+                開啟對應學習單 →
+              </button>
+            </div>
+          </div>
+
+          <!-- Summary Metadata Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+            <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)] mb-1">核心素養</div>
+              <div id="currCompetency" class="font-medium leading-snug"></div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)] mb-1">先備能力／建議對象</div>
+              <div id="currPrereq" class="font-medium leading-snug"></div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+              <div class="text-xs text-[var(--muted-foreground)] mb-1">授課時數／結業產出</div>
+              <div id="currOutput" class="font-medium leading-snug"></div>
+            </div>
+          </div>
+
+          <!-- Day-by-Day Teaching Plan Table -->
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse min-w-[680px]">
+              <thead>
+                <tr class="border-b-2 border-[var(--border)] text-left text-xs text-[var(--muted-foreground)]">
+                  <th class="py-2.5 pr-3 w-28 font-semibold">日期／堂次</th>
+                  <th class="py-2.5 pr-3 w-44 font-semibold">單元主題</th>
+                  <th class="py-2.5 pr-3 font-semibold">教學活動與重點</th>
+                  <th class="py-2.5 pr-3 w-40 font-semibold">評量／作品產出</th>
+                  <th class="py-2.5 w-36 font-semibold">準備材料</th>
+                </tr>
+              </thead>
+              <tbody id="currTableBody" class="divide-y divide-[var(--border)] align-top"></tbody>
+            </table>
+          </div>
+
+          <div class="pt-3 border-t border-[var(--border)] flex flex-col sm:flex-row justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span id="currFooterNote"></span>
+            <span>實際進度將依學員當日學習狀況微調</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Printable Worksheets Section (學習單) -->
+    <section id="worksheets" class="py-12 sm:py-16 border-b border-[var(--border)] scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 no-print">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">寒假班互動學習單</h2>
+            <p class="text-sm text-[var(--muted-foreground)] mt-1">每門課皆附一份專屬練習單，可直接在線上填寫、對答案、自動儲存草稿，或一鍵列印成 A4 紙本。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button id="wsCheckBtn" type="button" class="px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors whitespace-nowrap">檢查解答</button>
+            <button id="wsToggleKeyBtn" type="button" class="px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors whitespace-nowrap">顯示參考答案</button>
+            <button id="wsResetBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors whitespace-nowrap">清除重寫</button>
+            <button id="printWorksheetBtn" type="button" class="px-3.5 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 text-xs font-medium transition-opacity whitespace-nowrap">列印學習單 (A4)</button>
+          </div>
+        </div>
+
+        <!-- Worksheet Selector Tabs -->
+        <div id="worksheetTabs" class="flex items-center gap-2 overflow-x-auto nav-scroll pb-1 no-print" role="tablist" aria-label="切換課程學習單"></div>
+
+        <!-- Score Banner -->
+        <div id="wsScoreBanner" class="hidden no-print rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 text-sm flex flex-wrap items-center justify-between gap-2"></div>
+
+        <!-- Printable A4 Worksheet Sheet -->
+        <div id="worksheetPaper" class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-8 space-y-6">
+          <!-- Sheet Header -->
+          <div class="pb-4 border-b-2 border-[var(--border)] space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div id="wsBrandLine" class="text-xs font-medium text-[var(--muted-foreground)]"></div>
+                <h3 id="wsTitle" class="text-xl sm:text-2xl font-bold mt-0.5"></h3>
+              </div>
+              <span id="wsBadge" class="self-start sm:self-center px-3 py-1 rounded-full border border-[var(--border)] text-xs font-medium whitespace-nowrap"></span>
+            </div>
+
+            <!-- Fillable Student Info Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+              <label class="flex items-center gap-2">
+                <span class="text-[var(--muted-foreground)] whitespace-nowrap">姓名：</span>
+                <input id="wsStudentName" type="text" placeholder="請填寫姓名" class="w-full px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+              </label>
+              <label class="flex items-center gap-2">
+                <span class="text-[var(--muted-foreground)] whitespace-nowrap">年級：</span>
+                <input id="wsStudentGrade" type="text" placeholder="例：國小四年級" class="w-full px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+              </label>
+              <label class="flex items-center gap-2">
+                <span class="text-[var(--muted-foreground)] whitespace-nowrap">日期：</span>
+                <input id="wsDate" type="text" placeholder="2027 / __ / __" class="w-full px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+              </label>
+            </div>
+          </div>
+
+          <!-- Dynamic Worksheet Body -->
+          <div id="wsBody" class="space-y-6"></div>
+
+          <!-- Reference Answer Key (Collapsible / Printable Optional) -->
+          <div id="wsAnswerKey" class="hidden rounded-xl border border-[var(--success)]/35 bg-[var(--success)]/8 p-4 text-sm space-y-2">
+            <div class="font-semibold text-[var(--success)] text-xs sm:text-sm">參考解答與教學提示</div>
+            <div id="wsAnswerKeyBody" class="space-y-1.5 text-xs sm:text-sm leading-relaxed"></div>
+          </div>
+
+          <!-- Teacher Comment & Signature Box -->
+          <div class="pt-4 border-t border-[var(--border)] grid grid-cols-1 sm:grid-cols-12 gap-4 text-xs sm:text-sm">
+            <div class="sm:col-span-8">
+              <div class="font-medium mb-1.5">自我檢核／老師評語</div>
+              <textarea id="wsTeacherNote" rows="2" placeholder="記錄今日最有收穫的部分或老師回饋..." class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"></textarea>
+            </div>
+            <div class="sm:col-span-4 flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+                <span>今日完成度</span>
+                <span id="wsSaveStatus" class="no-print text-[var(--success)]">已自動儲存</span>
+              </div>
+              <div class="space-y-2 pt-2">
+                <div class="flex items-center gap-2 text-xs"><span class="whitespace-nowrap">家長簽名：</span><span class="flex-1 border-b border-[var(--border)] h-5"></span></div>
+                <div class="flex items-center gap-2 text-xs"><span class="whitespace-nowrap">老師簽核：</span><span class="flex-1 border-b border-[var(--border)] h-5"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tuition Estimator & Registration Section -->
+    <section id="calculator" class="py-12 sm:py-16 border-b border-[var(--border)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">學費試算與線上報名</h2>
+          <p class="text-sm text-[var(--muted-foreground)] mt-1">勾選想報名的課程與優惠身分，系統自動計算金額並同步帶入報名表。</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Left: Estimator -->
+          <div class="lg:col-span-5 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-5">
+            <div>
+              <h3 class="font-semibold text-base mb-3">1. 選擇欲報名課程</h3>
+              <div id="estimatorCourses" class="space-y-2.5"></div>
+            </div>
+
+            <div class="pt-4 border-t border-[var(--border)] space-y-2.5">
+              <h3 class="font-semibold text-base mb-2">2. 適用優惠與加購項目</h3>
+              <label class="flex items-start gap-2.5 text-sm cursor-pointer">
+                <input id="optEarlyBird" type="checkbox" checked class="mt-0.5 accent-[var(--primary)]" />
+                <span class="flex-1 min-w-0">
+                  <span class="font-medium block">早鳥優惠（<span id="earlyBirdLabelRate" class="tabular-nums">88</span> 折）</span>
+                  <span class="text-xs text-[var(--muted-foreground)]"><span id="earlyBirdLabelDate">1/10</span> 前完成報名與繳費即享優惠</span>
+                </span>
+              </label>
+              <label class="flex items-start gap-2.5 text-sm cursor-pointer">
+                <input id="optSibling" type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span class="flex-1 min-w-0">
+                  <span class="font-medium block">舊生 / 兄弟姊妹 / 雙人團報</span>
+                  <span class="text-xs text-[var(--muted-foreground)]">每門課再折抵 NT$ 300</span>
+                </span>
+              </label>
+              <label class="flex items-start gap-2.5 text-sm cursor-pointer">
+                <input id="optLunch" type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span class="flex-1 min-w-0">
+                  <span class="font-medium block">代訂營養午餐（含餐具清潔）</span>
+                  <span class="text-xs text-[var(--muted-foreground)]">依報名梯次天數計算，每餐 NT$ 120</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="pt-4 border-t border-[var(--border)] space-y-2 text-sm">
+              <div class="flex justify-between text-[var(--muted-foreground)]">
+                <span>原價合計</span>
+                <span id="estOriginal" class="tabular-nums">NT$ 0</span>
+              </div>
+              <div class="flex justify-between text-[var(--success)]">
+                <span>優惠折抵</span>
+                <span id="estDiscount" class="tabular-nums">- NT$ 0</span>
+              </div>
+              <div class="flex justify-between text-[var(--muted-foreground)]">
+                <span>午餐代訂費用</span>
+                <span id="estLunch" class="tabular-nums">NT$ 0</span>
+              </div>
+              <div class="flex justify-between items-baseline pt-2 border-t border-[var(--border)]">
+                <span class="font-semibold">預估應繳金額</span>
+                <span id="estTotal" class="text-2xl font-bold tabular-nums">NT$ 0</span>
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] pt-1">教材費已含於課程學費中，報名送出後將由專人確認保留名額。</p>
+            </div>
+          </div>
+
+          <!-- Right: Registration Form -->
+          <div id="register" class="lg:col-span-7 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 scroll-mt-24">
+            <h3 class="font-semibold text-base mb-1">填寫學員報名資料</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mb-5">此處為前端示範報名表，送出後會立即產生報名確認單並儲存在瀏覽器本機。</p>
+
+            <form id="registrationForm" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="studentName" class="block text-xs font-medium mb-1.5">學員姓名 <span class="text-[var(--error)]">*</span></label>
+                  <input id="studentName" type="text" required placeholder="例如：林子軒" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+                </div>
+                <div>
+                  <label for="studentGrade" class="block text-xs font-medium mb-1.5">就讀年級 <span class="text-[var(--error)]">*</span></label>
+                  <select id="studentGrade" required class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]">
+                    <option value="">請選擇年級</option>
+                    <option>國小一年級</option>
+                    <option>國小二年級</option>
+                    <option>國小三年級</option>
+                    <option>國小四年級</option>
+                    <option>國小五年級</option>
+                    <option>國小六年級</option>
+                    <option>國中七年級</option>
+                    <option>國中八年級</option>
+                    <option>國中九年級</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="parentName" class="block text-xs font-medium mb-1.5">家長姓名 <span class="text-[var(--error)]">*</span></label>
+                  <input id="parentName" type="text" required placeholder="例如：陳雅婷" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+                </div>
+                <div>
+                  <label for="parentPhone" class="block text-xs font-medium mb-1.5">聯絡電話 / 手機 <span class="text-[var(--error)]">*</span></label>
+                  <input id="parentPhone" type="tel" required placeholder="例如：0912-345-678" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lineId" class="block text-xs font-medium mb-1.5">家長 LINE ID（通知用）</label>
+                  <input id="lineId" type="text" placeholder="選填，方便發送上課提醒" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+                </div>
+                <div>
+                  <label for="paymentMethod" class="block text-xs font-medium mb-1.5">預計繳費方式</label>
+                  <select id="paymentMethod" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]">
+                    <option>銀行轉帳 / ATM</option>
+                    <option>櫃台現金 / 刷卡</option>
+                    <option>LINE Pay 轉帳</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="notes" class="block text-xs font-medium mb-1.5">備註（飲食過敏、接送需求、團報好友姓名）</label>
+                <textarea id="notes" rows="3" placeholder="例如：不吃花生、與王小明同學團報..." class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"></textarea>
+              </div>
+
+              <div id="formError" class="hidden text-xs text-[var(--error)] bg-[var(--error)]/10 border border-[var(--error)]/25 rounded-lg px-3 py-2"></div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+                <div class="text-xs text-[var(--muted-foreground)]">
+                  已選 <span id="selectedCountText" class="font-semibold text-[var(--foreground)] tabular-nums">0</span> 門課程，預估 <span id="formTotalText" class="font-semibold text-[var(--foreground)] tabular-nums">NT$ 0</span>
+                </div>
+                <button type="submit" class="px-6 py-2.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 text-sm font-medium transition-opacity">
+                  送出報名預約
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation View -->
+            <div id="confirmationBox" class="hidden animate-in space-y-4">
+              <div class="rounded-xl bg-[var(--success)]/12 border border-[var(--success)]/30 p-4">
+                <div class="text-sm font-semibold text-[var(--success)]">已完成預約登記（示範確認單）</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-1">報名編號：<span id="confirmCode" class="font-mono font-semibold text-[var(--foreground)]"></span></div>
+              </div>
+              <div id="confirmDetails" class="text-sm space-y-2 border border-[var(--border)] rounded-xl p-4 bg-[var(--background)]"></div>
+              <div class="flex flex-wrap gap-2">
+                <button id="newRegistrationBtn" type="button" class="px-4 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] hover:bg-[var(--secondary)] text-sm font-medium">繼續幫下一位報名</button>
+                <button id="viewAllRegsFromConfirmBtn" type="button" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium">檢視全部報名紀錄</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-12 sm:py-16">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+        <div class="text-center">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">常見問題</h2>
+          <p class="text-sm text-[var(--muted-foreground)] mt-1">報名、請假退費與接送相關規範說明。</p>
+        </div>
+
+        <div class="divide-y divide-[var(--border)] border border-[var(--border)] rounded-2xl bg-[var(--card)] overflow-hidden" id="faqList">
+          <div class="accordion-item" data-open="true">
+            <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[var(--secondary)]/50 transition-colors">
+              <span class="font-medium text-sm sm:text-base">2027 年春節期間有上課嗎？</span>
+              <svg class="accordion-chevron w-4 h-4 shrink-0 text-[var(--muted-foreground)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p class="px-5 pb-4 text-sm text-[var(--muted-foreground)] leading-relaxed">
+                  沒有。2027 年農曆春節連假為 2/4（四）至 2/10（三），本院所有寒假班均於 2/3（三）前結束，連假期間全館休館，2/11（四）中小學正常開學。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-open="false">
+            <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[var(--secondary)]/50 transition-colors">
+              <span class="font-medium text-sm sm:text-base">早鳥優惠與舊生／兄弟姊妹團報可以併用嗎？</span>
+              <svg class="accordion-chevron w-4 h-4 shrink-0 text-[var(--muted-foreground)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p class="px-5 pb-4 text-sm text-[var(--muted-foreground)] leading-relaxed">
+                  可以！在早鳥截止日前完成報名與繳費，即可先享早鳥折扣，再疊加舊生、兄弟姊妹或雙人團報每門 NT$ 300 折抵優惠。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-open="false">
+            <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[var(--secondary)]/50 transition-colors">
+              <span class="font-medium text-sm sm:text-base">臨時請假或需要退費怎麼辦理？</span>
+              <svg class="accordion-chevron w-4 h-4 shrink-0 text-[var(--muted-foreground)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p class="px-5 pb-4 text-sm text-[var(--muted-foreground)] leading-relaxed">
+                  開課前 14 日申請可全額退費；開課前 7–13 日退還 80%；開課前 1–6 日退還 50%。因病或不可抗力請假者，可申請同梯次補課或保留至春季常態班抵用（依各校實際規範調整）。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-open="false">
+            <button type="button" class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[var(--secondary)]/50 transition-colors">
+              <span class="font-medium text-sm sm:text-base">上下課接送與午休如何安排？</span>
+              <svg class="accordion-chevron w-4 h-4 shrink-0 text-[var(--muted-foreground)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <p class="px-5 pb-4 text-sm text-[var(--muted-foreground)] leading-relaxed">
+                  最早可於 08:30 提早報到，最晚接送時間為 17:30。報名全日班或同時選報上下午班之學員，12:00–13:30 均由值班老師陪同用餐與午休閱讀。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--border)] bg-[var(--card)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row justify-between gap-6 text-sm">
+      <div class="space-y-1.5">
+        <div id="footerBrand" class="font-semibold">拾光學苑 · 2027 寒假班</div>
+        <div class="text-xs text-[var(--muted-foreground)]">地址：<span id="footerAddress">台北市大安區示範路 123 號 3 樓</span></div>
+        <div class="text-xs text-[var(--muted-foreground)]">電話：<span id="footerPhone">02-2345-6789</span> ｜ LINE：<span id="footerLine">@shiguang2027</span></div>
+      </div>
+      <div class="text-xs text-[var(--muted-foreground)] sm:text-right space-y-1">
+        <div>2027 寒假班專屬網頁 · 零廣告純淨瀏覽</div>
+        <div>週一至週六 09:00 – 19:00 歡迎電話或官方 LINE 洽詢</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Syllabus Modal -->
+  <div id="courseModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+    <div class="w-full max-w-lg rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4 max-h-[85vh] overflow-y-auto animate-in" role="dialog" aria-modal="true" aria-labelledby="modalCourseTitle">
+      <div class="flex items-start justify-between gap-4 border-b border-[var(--border)] pb-3">
+        <div>
+          <div id="modalCourseMeta" class="text-xs text-[var(--muted-foreground)] mb-1"></div>
+          <h3 id="modalCourseTitle" class="text-lg font-bold"></h3>
+        </div>
+        <button id="closeCourseModal" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] hover:bg-[var(--secondary)] text-xs">關閉</button>
+      </div>
+      <p id="modalCourseDesc" class="text-sm text-[var(--muted-foreground)] leading-relaxed"></p>
+      <div>
+        <div class="text-xs font-semibold mb-2">每日課程規劃</div>
+        <ul id="modalCourseSyllabus" class="space-y-2 text-sm"></ul>
+      </div>
+      <div class="grid grid-cols-2 gap-2 pt-1">
+        <button id="modalJumpPlanBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors">查看完整課程計劃</button>
+        <button id="modalJumpWsBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors">開啟對應學習單</button>
+      </div>
+      <div class="flex items-center justify-between pt-3 border-t border-[var(--border)]">
+        <div>
+          <div class="text-xs text-[var(--muted-foreground)]">早鳥優惠價 / 原價</div>
+          <div class="tabular-nums"><span id="modalEarlyPrice" class="text-lg font-bold"></span> <span id="modalOrigPrice" class="text-xs text-[var(--muted-foreground)] line-through ml-1"></span></div>
+        </div>
+        <button id="modalSelectBtn" type="button" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium">加入報名表</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Edit Settings Drawer -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+    <div class="w-full max-w-lg rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4 max-h-[88vh] overflow-y-auto animate-in" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+      <div class="flex items-center justify-between border-b border-[var(--border)] pb-3">
+        <div>
+          <h3 id="adminModalTitle" class="text-lg font-bold">編輯網站發佈設定</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">修改後整頁內容與試算折扣會即時更新</p>
+        </div>
+        <button id="closeAdminModal" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] hover:bg-[var(--secondary)] text-xs">關閉</button>
+      </div>
+
+      <form id="settingsForm" class="space-y-3 text-sm">
+        <div>
+          <label for="setBrand" class="block text-xs font-medium mb-1">機構 / 補習班 / 教室名稱</label>
+          <input id="setBrand" type="text" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+        </div>
+        <div>
+          <label for="setTitle" class="block text-xs font-medium mb-1">主標題</label>
+          <input id="setTitle" type="text" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+        </div>
+        <div>
+          <label for="setSubtitle" class="block text-xs font-medium mb-1">副標題說明</label>
+          <textarea id="setSubtitle" rows="2" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]"></textarea>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="setEarlyDate" class="block text-xs font-medium mb-1">早鳥截止日</label>
+            <input id="setEarlyDate" type="text" placeholder="1/10（日）" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+          </div>
+          <div>
+            <label for="setEarlyRate" class="block text-xs font-medium mb-1">早鳥折數（例：88）</label>
+            <input id="setEarlyRate" type="number" min="50" max="100" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="setPhone" class="block text-xs font-medium mb-1">聯絡電話</label>
+            <input id="setPhone" type="text" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+          </div>
+          <div>
+            <label for="setLine" class="block text-xs font-medium mb-1">官方 LINE ID</label>
+            <input id="setLine" type="text" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+          </div>
+        </div>
+        <div>
+          <label for="setAddress" class="block text-xs font-medium mb-1">上課地址</label>
+          <input id="setAddress" type="text" class="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)]" />
+        </div>
+        <div class="flex items-center justify-between pt-3 border-t border-[var(--border)] gap-2">
+          <button id="resetSettingsBtn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] text-xs hover:bg-[var(--secondary)]">恢復預設值</button>
+          <button type="submit" class="px-5 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium">套用更新</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Saved Registrations Modal -->
+  <div id="regsModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
+    <div class="w-full max-w-2xl rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4 max-h-[85vh] overflow-y-auto animate-in" role="dialog" aria-modal="true" aria-labelledby="regsModalTitle">
+      <div class="flex items-center justify-between border-b border-[var(--border)] pb-3">
+        <div>
+          <h3 id="regsModalTitle" class="text-lg font-bold">已送出報名紀錄（本機預覽）</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">正式上線後可串接 Google 表單、LINE 或後台資料庫</p>
+        </div>
+        <button id="closeRegsModal" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] hover:bg-[var(--secondary)] text-xs">關閉</button>
+      </div>
+      <div id="regsList" class="space-y-3 text-sm"></div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-[var(--border)]">
+        <button id="clearRegsBtn" type="button" class="px-3 py-1.5 rounded-lg border border-[var(--border)] text-xs hover:bg-[var(--secondary)]">清除示範紀錄</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_SETTINGS = {
+      brandName: '拾光學苑',
+      heroTitle: '2027 寒假班 正式開放報名',
+      heroSubtitle: '精準對應 2027 台灣中小學寒假行事曆，所有課程皆安排於農曆春節（2/4–2/10）前完成。小班制實作教學，讓孩子在開學前收穫作品、方法與學習自信。',
+      earlyDate: '1/10（日）',
+      earlyRate: 88,
+      phone: '02-2345-6789',
+      lineId: '@shiguang2027',
+      address: '台北市大安區示範路 123 號 3 樓'
+    };
+
+    const COURSES = [
+      {
+        id: 'math-board',
+        title: '數理邏輯與桌遊思維營',
+        category: 'low',
+        gradeLabel: '國小 1–3 年級',
+        session: '梯次二（1/25–1/29）',
+        days: 5,
+        slot: '上午',
+        time: '09:00 – 12:00',
+        price: 4500,
+        seatsTotal: 12,
+        seatsLeft: 4,
+        desc: '透過策略桌遊、空間積木與生活數學任務，培養數感、推理與團隊表達能力。',
+        syllabus: [
+          'Day 1｜數字魔法與心算策略桌遊',
+          'Day 2｜平面與立體幾何積木挑戰',
+          'Day 3｜條件推理與偵探解謎任務',
+          'Day 4｜金錢換算與小小市集模擬',
+          'Day 5｜邏輯關卡發表會與結業頒獎'
+        ]
+      },
+      {
+        id: 'eng-drama',
+        title: '英語故事繪本與口說戲劇營',
+        category: 'low',
+        gradeLabel: '國小 1–4 年級',
+        session: '梯次二（1/25–1/29）',
+        days: 5,
+        slot: '下午',
+        time: '13:30 – 16:30',
+        price: 4800,
+        seatsTotal: 12,
+        seatsLeft: 5,
+        desc: '沉浸式全英語互動環境，從繪本共讀延伸至角色扮演、配音與短劇發表。',
+        syllabus: [
+          'Day 1｜冬季繪本共讀與發音節奏遊戲',
+          'Day 2｜生活情境對話與角色卡片設計',
+          'Day 3｜短劇台詞排練與肢體表達',
+          'Day 4｜英語配音挑戰與道具手作',
+          'Day 5｜成果小劇場錄影與家長分享'
+        ]
+      },
+      {
+        id: 'scratch-ai',
+        title: 'Scratch 與 AI 創意程式實作',
+        category: 'high',
+        gradeLabel: '國小 4–6 年級',
+        session: '梯次二（1/25–1/29）',
+        days: 5,
+        slot: '全日',
+        time: '09:00 – 16:30',
+        price: 7800,
+        seatsTotal: 12,
+        seatsLeft: 2,
+        desc: '零基礎也能上手！結合視覺化程式邏輯與 AI 圖像／語音工具，打造專屬互動小遊戲。',
+        syllabus: [
+          'Day 1｜演算法概念與動畫角色設計',
+          'Day 2｜條件判斷、變數與計分系統',
+          'Day 3｜認識 AI 辨識模型與互動指令',
+          'Day 4｜專題遊戲開發與除錯工作坊',
+          'Day 5｜遊戲博覽會試玩與作品簡報'
+        ]
+      },
+      {
+        id: 'science-maker',
+        title: '自然實驗與科學創客工坊',
+        category: 'high',
+        gradeLabel: '國小 3–6 年級',
+        session: '梯次三（2/1–2/3）',
+        days: 3,
+        slot: '上午',
+        time: '09:00 – 12:00',
+        price: 3200,
+        seatsTotal: 12,
+        seatsLeft: 6,
+        desc: '年前三天動手做！每天完成一件可帶回家的科學機構作品，從觀察現象到驗證原理。',
+        syllabus: [
+          'Day 1｜光影折射實驗與萬花筒結構',
+          'Day 2｜酸鹼變色化學魔術與結晶觀察',
+          'Day 3｜氣壓動力車組裝與距離競賽'
+        ]
+      },
+      {
+        id: 'reading-writing',
+        title: '國語文閱讀素養與寫作特訓',
+        category: 'high',
+        gradeLabel: '國小 5–6 年級',
+        session: '梯次一（1/21–1/22）',
+        days: 2,
+        slot: '下午',
+        time: '13:30 – 16:30',
+        price: 2200,
+        seatsTotal: 12,
+        seatsLeft: 3,
+        desc: '銜接長文閱讀與國中寫作架構，練習抓重點、心智圖整理與有溫度的故事描寫。',
+        syllabus: [
+          'Day 1｜長文閱讀策略、提問技巧與心智圖拆解',
+          'Day 2｜五感描寫、結構布局與個人範文批改'
+        ]
+      },
+      {
+        id: 'junior-prep',
+        title: '國一先修與會考解題衝刺班',
+        category: 'junior',
+        gradeLabel: '國中 7–9 年級',
+        session: '梯次二（1/25–1/29）',
+        days: 5,
+        slot: '全日',
+        time: '09:00 – 16:30',
+        price: 6900,
+        seatsTotal: 12,
+        seatsLeft: 4,
+        desc: '集中火力補強國英數核心觀念，搭配下學期進度預習與個人化錯題筆記建立。',
+        syllabus: [
+          'Day 1｜數學核心運算診斷與解題節奏',
+          'Day 2｜英語閱讀素養長文與高頻文法',
+          'Day 3｜自然科圖表判讀與跨單元整合',
+          'Day 4｜國文文言文攻略與作文立意',
+          'Day 5｜模擬檢測、個別講評與開學讀書計畫'
+        ]
+      }
+    ];
+
+    // Exact 2027 Taiwan calendar: 1/18 (Mon) through 2/14 (Sun)
+    const CALENDAR_DAYS = [
+      { key: '2027-01-18', label: '1/18', dow: '一', type: 'school', badge: '學期末', title: '115 學年度第一學期尾聲', desc: '正常上課週，建議提前完成寒假班選課與早鳥登記。', sessions: [] },
+      { key: '2027-01-19', label: '1/19', dow: '二', type: 'school', badge: '學期末', title: '期末整理日', desc: '正常上課日。', sessions: [] },
+      { key: '2027-01-20', label: '1/20', dow: '三', type: 'school', badge: '休業式', title: '中小學休業式', desc: '第一學期結束，明日正式開始 2027 寒假！', sessions: [] },
+      { key: '2027-01-21', label: '1/21', dow: '四', type: 'camp1', badge: '寒假開始', title: '梯次一｜暖身兩日營 Day 1', desc: '2027 寒假第一天！閱讀寫作兩日特訓班開課。', sessions: ['13:30–16:30 國語文閱讀素養與寫作特訓'] },
+      { key: '2027-01-22', label: '1/22', dow: '五', type: 'camp1', badge: '梯次一', title: '梯次一｜暖身兩日營 Day 2', desc: '暖身兩日營結業並帶回個人批改作品。', sessions: ['13:30–16:30 國語文閱讀素養與寫作特訓（結業）'] },
+      { key: '2027-01-23', label: '1/23', dow: '六', type: 'weekend', badge: '週末', title: '週末休館', desc: '週末家庭時光，下週一主力五日營開課。', sessions: [] },
+      { key: '2027-01-24', label: '1/24', dow: '日', type: 'weekend', badge: '週末', title: '開課前準備提醒', desc: '請確認梯次二報到通知與教材清單。', sessions: [] },
+
+      { key: '2027-01-25', label: '1/25', dow: '一', type: 'camp2', badge: '梯次二', title: '五日主力營隊 Day 1', desc: '寒假最完整的一週！所有上午、下午與全日專題班皆同步開課。', sessions: ['09:00–12:00 數理邏輯與桌遊思維營', '13:30–16:30 英語故事繪本與口說戲劇營', '09:00–16:30 Scratch 與 AI 創意程式實作', '09:00–16:30 國一先修與會考解題衝刺班'] },
+      { key: '2027-01-26', label: '1/26', dow: '二', type: 'camp2', badge: '梯次二', title: '五日主力營隊 Day 2', desc: '核心觀念與分組任務推進日。', sessions: ['數理邏輯 / 英語戲劇 / Scratch AI / 國一先修 同步授課'] },
+      { key: '2027-01-27', label: '1/27', dow: '三', type: 'camp2', badge: '梯次二', title: '五日主力營隊 Day 3', desc: '期中實作驗收與老師個別回饋。', sessions: ['數理邏輯 / 英語戲劇 / Scratch AI / 國一先修 同步授課'] },
+      { key: '2027-01-28', label: '1/28', dow: '四', type: 'camp2', badge: '梯次二', title: '五日主力營隊 Day 4', desc: '專題作品完成與發表彩排日。', sessions: ['數理邏輯 / 英語戲劇 / Scratch AI / 國一先修 同步授課'] },
+      { key: '2027-01-29', label: '1/29', dow: '五', type: 'camp2', badge: '梯次二', title: '五日主力營隊 成果發表日', desc: '各班進行作品展示、英語小劇場與模擬講評。', sessions: ['15:30 起開放家長入班參觀成果（詳見行前通知）'] },
+      { key: '2027-01-30', label: '1/30', dow: '六', type: 'weekend', badge: '週末', title: '週末休館', desc: '本週梯次圓滿結束。', sessions: [] },
+      { key: '2027-01-31', label: '1/31', dow: '日', type: 'weekend', badge: '週末', title: '週末休館', desc: '迎接年前最後一個精選三日梯次。', sessions: [] },
+
+      { key: '2027-02-01', label: '2/1', dow: '一', type: 'camp3', badge: '梯次三', title: '年前精選三日班 Day 1', desc: '科學創客實驗工坊開課，避開年貨採買與返鄉車潮。', sessions: ['09:00–12:00 自然實驗與科學創客工坊'] },
+      { key: '2027-02-02', label: '2/2', dow: '二', type: 'camp3', badge: '梯次三', title: '年前精選三日班 Day 2', desc: '化學實驗與結晶觀察主題。', sessions: ['09:00–12:00 自然實驗與科學創客工坊'] },
+      { key: '2027-02-03', label: '2/3', dow: '三', type: 'camp3', badge: '梯次三', title: '年前精選三日班 結業日', desc: '所有 2027 寒假班皆於今日順利結束，祝大家新年快樂！', sessions: ['09:00–12:00 自然實驗與科學創客工坊（結業）'] },
+      { key: '2027-02-04', label: '2/4', dow: '四', type: 'holiday', badge: '春節連假', title: '春節假期開始（停課）', desc: '全館休館，無任何課程。', sessions: [] },
+      { key: '2027-02-05', label: '2/5', dow: '五', type: 'holiday', badge: '除夕', title: '農曆除夕（停課）', desc: '闔家團圓日，全館休館。', sessions: [] },
+      { key: '2027-02-06', label: '2/6', dow: '六', type: 'holiday', badge: '初一', title: '大年初一（停課）', desc: '新春快樂！全館休館。', sessions: [] },
+      { key: '2027-02-07', label: '2/7', dow: '日', type: 'holiday', badge: '初二', title: '大年初二（停課）', desc: '全館休館。', sessions: [] },
+
+      { key: '2027-02-08', label: '2/8', dow: '一', type: 'holiday', badge: '初三', title: '大年初三（停課）', desc: '全館休館。', sessions: [] },
+      { key: '2027-02-09', label: '2/9', dow: '二', type: 'holiday', badge: '春節補假', title: '大年初四／補假（停課）', desc: '全館休館。', sessions: [] },
+      { key: '2027-02-10', label: '2/10', dow: '三', type: 'holiday', badge: '寒假最後一天', title: '大年初五／補假（停課）', desc: '春節連假與寒假最後一天，記得整理開學書包。', sessions: [] },
+      { key: '2027-02-11', label: '2/11', dow: '四', type: 'open', badge: '正式開學', title: '115 學年度第二學期開學', desc: '中小學正式開學，期待春季常態班再相見！', sessions: [] },
+      { key: '2027-02-12', label: '2/12', dow: '五', type: 'school', badge: '開學週', title: '正常上課日', desc: '開學第二天，調整作息。', sessions: [] },
+      { key: '2027-02-13', label: '2/13', dow: '六', type: 'weekend', badge: '週末', title: '週末', desc: '開學後第一個週末。', sessions: [] },
+      { key: '2027-02-14', label: '2/14', dow: '日', type: 'weekend', badge: '週末', title: '週末', desc: '開學後第一個週末。', sessions: [] }
+    ];
+
+    let settings = loadJSON('w2027_settings', DEFAULT_SETTINGS);
+    let registrations = loadJSON('w2027_regs', []);
+    let selectedGrade = 'all';
+    let selectedSlot = 'all';
+    let selectedCourseIds = new Set(['scratch-ai']);
+    let activeCalKey = '2027-01-25';
+    let modalCourseId = null;
+
+    function loadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function saveJSON(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch {}
+    }
+
+    function formatNT(n) {
+      return 'NT$ ' + Math.round(n).toLocaleString('zh-Hant-TW');
+    }
+
+    function earlyBirdPrice(price) {
+      return Math.round((price * settings.earlyRate) / 100);
+    }
+
+    function applySettings() {
+      document.getElementById('brandInitial').textContent = (settings.brandName || '學').trim().charAt(0);
+      document.getElementById('brandNameHeader').textContent = settings.brandName;
+      document.getElementById('heroTitle').textContent = settings.heroTitle;
+      document.getElementById('heroSubtitle').textContent = settings.heroSubtitle;
+      document.getElementById('statEarlyBird').textContent = `${settings.earlyDate} 享 ${settings.earlyRate} 折`;
+      document.getElementById('earlyBirdLabelRate').textContent = settings.earlyRate;
+      document.getElementById('earlyBirdLabelDate').textContent = settings.earlyDate;
+      document.getElementById('footerBrand').textContent = `${settings.brandName} · 2027 寒假班`;
+      document.getElementById('footerAddress').textContent = settings.address;
+      document.getElementById('footerPhone').textContent = settings.phone;
+      document.getElementById('footerLine').textContent = settings.lineId;
+      document.title = `2027 寒假班招生與報名 | ${settings.brandName}`;
+      renderCourses();
+      renderEstimator();
+    }
+
+    function renderCalendar() {
+      const grid = document.getElementById('calendarGrid');
+      grid.innerHTML = '';
+
+      CALENDAR_DAYS.forEach(d => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        let tone = 'bg-[var(--background)] border-[var(--border)] text-[var(--foreground)]';
+        let dot = '';
+        if (d.type === 'camp1' || d.type === 'camp2' || d.type === 'camp3') {
+          tone = 'bg-[var(--primary)]/12 border-[var(--primary)]/35 hover:bg-[var(--primary)]/20';
+          dot = '<span class="w-1.5 h-1.5 rounded-full bg-[var(--primary)] mx-auto mt-1"></span>';
+        } else if (d.type === 'holiday') {
+          tone = 'bg-[var(--warning)]/12 border-[var(--warning)]/35 hover:bg-[var(--warning)]/20';
+          dot = '<span class="w-1.5 h-1.5 rounded-full bg-[var(--warning)] mx-auto mt-1"></span>';
+        } else if (d.type === 'open') {
+          tone = 'bg-[var(--success)]/15 border-[var(--success)]/45 hover:bg-[var(--success)]/25';
+          dot = '<span class="w-1.5 h-1.5 rounded-full bg-[var(--success)] mx-auto mt-1"></span>';
+        } else if (d.type === 'weekend') {
+          tone = 'bg-[var(--secondary)]/45 border-[var(--border)] text-[var(--muted-foreground)]';
+        } else {
+          tone = 'bg-[var(--background)] border-[var(--border)] text-[var(--muted-foreground)] hover:bg-[var(--secondary)]/60';
+        }
+
+        btn.className = `rounded-lg border p-1.5 sm:p-2 text-center transition-colors min-h-[52px] sm:min-h-[60px] flex flex-col justify-between ${tone} ${d.key === activeCalKey ? 'cal-day-active' : ''}`;
+        const subLabel = d.type === 'holiday' ? (d.badge === '春節連假' ? '春節' : d.badge === '寒假最後一天' ? '初五' : d.badge === '春節補假' ? '初四' : d.badge) : d.type === 'open' ? '開學' : d.label === '1/21' ? '放假' : '';
+        btn.innerHTML = `
+          <div class="text-xs font-medium tabular-nums">${d.label}</div>
+          ${subLabel ? `<div class="text-xs leading-none opacity-80 truncate">${subLabel}</div>` : dot || '<span class="h-1.5 mt-1"></span>'}
+        `;
+        btn.addEventListener('click', () => {
+          activeCalKey = d.key;
+          renderCalendar();
+          updateCalendarDetail(d);
+        });
+        grid.appendChild(btn);
+      });
+
+      const current = CALENDAR_DAYS.find(x => x.key === activeCalKey) || CALENDAR_DAYS[7];
+      updateCalendarDetail(current);
+    }
+
+    function updateCalendarDetail(d) {
+      document.getElementById('calDetailDate').textContent = `${d.label}（${d.dow}）`;
+      const badge = document.getElementById('calDetailBadge');
+      badge.textContent = d.badge;
+      badge.className = 'px-2.5 py-1 rounded-full text-xs font-medium ';
+      if (d.type === 'holiday') {
+        badge.className += 'bg-[var(--warning)]/20 text-[var(--foreground)]';
+      } else if (d.type === 'open') {
+        badge.className += 'bg-[var(--success)]/20 text-[var(--foreground)]';
+      } else if (d.type.startsWith('camp')) {
+        badge.className += 'bg-[var(--primary)]/18 text-[var(--foreground)]';
+      } else {
+        badge.className += 'bg-[var(--secondary)] text-[var(--muted-foreground)]';
+      }
+
+      document.getElementById('calDetailTitle').textContent = d.title;
+      document.getElementById('calDetailDesc').textContent = d.desc;
+
+      const list = document.getElementById('calDetailSessions');
+      list.innerHTML = '';
+      if (d.sessions.length) {
+        d.sessions.forEach(s => {
+          const div = document.createElement('div');
+          div.className = 'px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]';
+          div.textContent = s;
+          list.appendChild(div);
+        });
+      }
+    }
+
+    function renderCourses() {
+      const grid = document.getElementById('courseGrid');
+      const empty = document.getElementById('courseEmpty');
+      const filtered = COURSES.filter(c => {
+        const matchGrade = selectedGrade === 'all' || c.category === selectedGrade;
+        const matchSlot = selectedSlot === 'all' || c.slot === selectedSlot;
+        return matchGrade && matchSlot;
+      });
+
+      grid.innerHTML = '';
+      if (!filtered.length) {
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      filtered.forEach(c => {
+        const isSelected = selectedCourseIds.has(c.id);
+        const eb = earlyBirdPrice(c.price);
+        const filledPct = Math.round(((c.seatsTotal - c.seatsLeft) / c.seatsTotal) * 100);
+        const lowSeat = c.seatsLeft <= 3;
+
+        const card = document.createElement('article');
+        card.className = `rounded-2xl border bg-[var(--card)] p-5 flex flex-col justify-between gap-4 transition-all ${isSelected ? 'border-[var(--primary)] ring-1 ring-[var(--primary)]' : 'border-[var(--border)] hover:border-[var(--muted-foreground)]/45'}`;
+        card.innerHTML = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="px-2 py-0.5 rounded-md bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium">${c.gradeLabel}</span>
+              <span class="text-[var(--muted-foreground)]">${c.slot}班 · ${c.days}日</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-base leading-snug">${c.title}</h3>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1">${c.session}｜${c.time}</p>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">${c.desc}</p>
+          </div>
+
+          <div class="space-y-3 pt-2 border-t border-[var(--border)]">
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs">
+                <span class="${lowSeat ? 'text-[var(--warning)] font-medium' : 'text-[var(--muted-foreground)]'}">${lowSeat ? '即將額滿，剩餘 ' + c.seatsLeft + ' 位' : '尚餘 ' + c.seatsLeft + ' / ' + c.seatsTotal + ' 名'}</span>
+                <span class="tabular-nums text-[var(--muted-foreground)]">${filledPct}%</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-[var(--secondary)] overflow-hidden">
+                <div class="h-full rounded-full ${lowSeat ? 'bg-[var(--warning)]' : 'bg-[var(--primary)]'}" style="width: ${filledPct}%"></div>
+              </div>
+            </div>
+
+            <div class="flex items-baseline justify-between gap-2">
+              <div class="tabular-nums">
+                <span class="text-lg font-bold">${formatNT(eb)}</span>
+                <span class="text-xs text-[var(--muted-foreground)] ml-1 line-through">${formatNT(c.price)}</span>
+              </div>
+              <span class="text-xs text-[var(--muted-foreground)]">早鳥價</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-action="detail" data-id="${c.id}" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)] text-xs font-medium transition-colors">查看課表</button>
+              <button type="button" data-action="toggle" data-id="${c.id}" class="px-3 py-2 rounded-lg text-xs font-medium transition-colors ${isSelected ? 'bg-[var(--success)]/15 text-[var(--success)] border border-[var(--success)]/35' : 'bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90'}">${isSelected ? '已加入報名' : '加入報名'}</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll('button[data-action="detail"]').forEach(btn => {
+        btn.addEventListener('click', () => openCourseModal(btn.dataset.id));
+      });
+      grid.querySelectorAll('button[data-action="toggle"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          if (selectedCourseIds.has(id)) selectedCourseIds.delete(id);
+          else selectedCourseIds.add(id);
+          renderCourses();
+          renderEstimator();
+        });
+      });
+    }
+
+    function openCourseModal(id) {
+      const c = COURSES.find(x => x.id === id);
+      if (!c) return;
+      modalCourseId = id;
+      document.getElementById('modalCourseMeta').textContent = `${c.gradeLabel} · ${c.session} · ${c.time}`;
+      document.getElementById('modalCourseTitle').textContent = c.title;
+      document.getElementById('modalCourseDesc').textContent = c.desc;
+      document.getElementById('modalEarlyPrice').textContent = formatNT(earlyBirdPrice(c.price));
+      document.getElementById('modalOrigPrice').textContent = formatNT(c.price);
+
+      const ul = document.getElementById('modalCourseSyllabus');
+      ul.innerHTML = '';
+      c.syllabus.forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'px-3 py-2 rounded-lg bg-[var(--background)] border border-[var(--border)]';
+        li.textContent = item;
+        ul.appendChild(li);
+      });
+
+      const selectBtn = document.getElementById('modalSelectBtn');
+      selectBtn.textContent = selectedCourseIds.has(id) ? '已加入（前往報名表）' : '加入報名表';
+
+      const modal = document.getElementById('courseModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function calcTotals() {
+      const earlyOn = document.getElementById('optEarlyBird').checked;
+      const siblingOn = document.getElementById('optSibling').checked;
+      const lunchOn = document.getElementById('optLunch').checked;
+
+      let original = 0;
+      let afterEarly = 0;
+      let totalDays = 0;
+      let count = 0;
+
+      COURSES.forEach(c => {
+        if (!selectedCourseIds.has(c.id)) return;
+        count += 1;
+        original += c.price;
+        afterEarly += earlyOn ? earlyBirdPrice(c.price) : c.price;
+        totalDays += c.days;
+      });
+
+      const siblingDiscount = siblingOn ? count * 300 : 0;
+      const discount = (original - afterEarly) + Math.min(afterEarly, siblingDiscount);
+      const lunchCost = lunchOn ? totalDays * 120 : 0;
+      const finalTotal = Math.max(0, original - discount + lunchCost);
+
+      return { count, original, discount, lunchCost, finalTotal, totalDays };
+    }
+
+    function renderEstimator() {
+      const wrap = document.getElementById('estimatorCourses');
+      wrap.innerHTML = '';
+
+      COURSES.forEach(c => {
+        const checked = selectedCourseIds.has(c.id);
+        const label = document.createElement('label');
+        label.className = `flex items-start justify-between gap-3 p-2.5 rounded-lg border cursor-pointer transition-colors text-xs sm:text-sm ${checked ? 'border-[var(--primary)] bg-[var(--primary)]/8' : 'border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)]/50'}`;
+        label.innerHTML = `
+          <span class="flex items-start gap-2.5 min-w-0">
+            <input type="checkbox" ${checked ? 'checked' : ''} data-est-id="${c.id}" class="mt-0.5 accent-[var(--primary)]" />
+            <span class="min-w-0">
+              <span class="font-medium block truncate">${c.title}</span>
+              <span class="text-xs text-[var(--muted-foreground)]">${c.session} · ${c.slot}</span>
+            </span>
+          </span>
+          <span class="tabular-nums font-medium shrink-0">${formatNT(c.price)}</span>
+        `;
+        label.querySelector('input').addEventListener('change', (e) => {
+          if (e.target.checked) selectedCourseIds.add(c.id);
+          else selectedCourseIds.delete(c.id);
+          renderCourses();
+          renderEstimator();
+        });
+        wrap.appendChild(label);
+      });
+
+      const t = calcTotals();
+      document.getElementById('estOriginal').textContent = formatNT(t.original);
+      document.getElementById('estDiscount').textContent = '- ' + formatNT(t.discount);
+      document.getElementById('estLunch').textContent = formatNT(t.lunchCost);
+      document.getElementById('estTotal').textContent = formatNT(t.finalTotal);
+      document.getElementById('selectedCountText').textContent = t.count;
+      document.getElementById('formTotalText').textContent = formatNT(t.finalTotal);
+    }
+
+    function updateRegBadge() {
+      document.getElementById('regCountBadge').textContent = registrations.length;
+    }
+
+    function renderRegsList() {
+      const box = document.getElementById('regsList');
+      box.innerHTML = '';
+      if (!registrations.length) {
+        box.innerHTML = '<div class="text-center py-8 text-[var(--muted-foreground)] text-sm">目前尚無報名紀錄，填寫下方報名表即可測試預約流程。</div>';
+        return;
+      }
+      registrations.slice().reverse().forEach(r => {
+        const card = document.createElement('div');
+        card.className = 'rounded-xl border border-[var(--border)] bg-[var(--background)] p-4 space-y-1.5';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-semibold">${r.studentName}（${r.studentGrade}）</span>
+            <span class="font-mono text-xs text-[var(--muted-foreground)]">${r.code}</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]">家長：${r.parentName} · ${r.parentPhone}${r.lineId ? ' · LINE: ' + r.lineId : ''}</div>
+          <div class="text-xs">課程：${r.courses.join('、')}</div>
+          <div class="flex items-center justify-between text-xs pt-1 border-t border-[var(--border)]">
+            <span class="text-[var(--muted-foreground)]">${r.paymentMethod}</span>
+            <span class="font-bold tabular-nums">${formatNT(r.total)}</span>
+          </div>
+        `;
+        box.appendChild(card);
+      });
+    }
+
+    // Event bindings
+    document.querySelectorAll('.filter-grade').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectedGrade = btn.dataset.grade;
+        document.querySelectorAll('.filter-grade').forEach(b => {
+          const active = b.dataset.grade === selectedGrade;
+          b.className = `filter-grade px-3 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] whitespace-nowrap ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-[var(--card)] hover:bg-[var(--secondary)]'}`;
+        });
+        renderCourses();
+      });
+    });
+
+    document.getElementById('slotFilter').addEventListener('change', (e) => {
+      selectedSlot = e.target.value;
+      renderCourses();
+    });
+
+    ['optEarlyBird', 'optSibling', 'optLunch'].forEach(id => {
+      document.getElementById(id).addEventListener('change', renderEstimator);
+    });
+
+    document.getElementById('closeCourseModal').addEventListener('click', () => closeModal('courseModal'));
+    document.getElementById('courseModal').addEventListener('click', (e) => {
+      if (e.target.id === 'courseModal') closeModal('courseModal');
+    });
+    document.getElementById('modalSelectBtn').addEventListener('click', () => {
+      if (modalCourseId) {
+        selectedCourseIds.add(modalCourseId);
+        renderCourses();
+        renderEstimator();
+      }
+      closeModal('courseModal');
+      document.getElementById('register').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.accordion-item');
+        const open = item.getAttribute('data-open') === 'true';
+        item.setAttribute('data-open', String(!open));
+      });
+    });
+
+    // Registration form submit
+    document.getElementById('registrationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const errBox = document.getElementById('formError');
+      const t = calcTotals();
+      if (t.count === 0) {
+        errBox.textContent = '請至少勾選一門想報名的課程。';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      errBox.classList.add('hidden');
+
+      const code = 'W27-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+      const courseNames = COURSES.filter(c => selectedCourseIds.has(c.id)).map(c => c.title);
+      const record = {
+        code,
+        studentName: document.getElementById('studentName').value.trim(),
+        studentGrade: document.getElementById('studentGrade').value,
+        parentName: document.getElementById('parentName').value.trim(),
+        parentPhone: document.getElementById('parentPhone').value.trim(),
+        lineId: document.getElementById('lineId').value.trim(),
+        paymentMethod: document.getElementById('paymentMethod').value,
+        notes: document.getElementById('notes').value.trim(),
+        courses: courseNames,
+        total: t.finalTotal,
+        createdAt: new Date().toLocaleString('zh-Hant-TW')
+      };
+
+      registrations.push(record);
+      saveJSON('w2027_regs', registrations);
+      updateRegBadge();
+
+      document.getElementById('confirmCode').textContent = code;
+      document.getElementById('confirmDetails').innerHTML = `
+        <div class="flex justify-between gap-2"><span class="text-[var(--muted-foreground)]">學員資料</span><span class="font-medium text-right">${record.studentName}（${record.studentGrade}）</span></div>
+        <div class="flex justify-between gap-2"><span class="text-[var(--muted-foreground)]">家長聯絡</span><span class="text-right">${record.parentName} / ${record.parentPhone}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-[var(--muted-foreground)]">報名課程</span><span class="text-right">${record.courses.join('、')}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-[var(--muted-foreground)]">繳費方式</span><span class="text-right">${record.paymentMethod}</span></div>
+        <div class="flex justify-between gap-2 pt-2 border-t border-[var(--border)]"><span class="font-semibold">預估金額</span><span class="font-bold tabular-nums">${formatNT(record.total)}</span></div>
+      `;
+
+      document.getElementById('registrationForm').classList.add('hidden');
+      document.getElementById('confirmationBox').classList.remove('hidden');
+    });
+
+    document.getElementById('newRegistrationBtn').addEventListener('click', () => {
+      document.getElementById('registrationForm').reset();
+      document.getElementById('confirmationBox').classList.add('hidden');
+      document.getElementById('registrationForm').classList.remove('hidden');
+    });
+
+    // Admin settings modal
+    document.getElementById('openAdminBtn').addEventListener('click', () => {
+      document.getElementById('setBrand').value = settings.brandName;
+      document.getElementById('setTitle').value = settings.heroTitle;
+      document.getElementById('setSubtitle').value = settings.heroSubtitle;
+      document.getElementById('setEarlyDate').value = settings.earlyDate;
+      document.getElementById('setEarlyRate').value = settings.earlyRate;
+      document.getElementById('setPhone').value = settings.phone;
+      document.getElementById('setLine').value = settings.lineId;
+      document.getElementById('setAddress').value = settings.address;
+      const modal = document.getElementById('adminModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+    document.getElementById('closeAdminModal').addEventListener('click', () => closeModal('adminModal'));
+    document.getElementById('adminModal').addEventListener('click', (e) => {
+      if (e.target.id === 'adminModal') closeModal('adminModal');
+    });
+
+    document.getElementById('settingsForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      settings = {
+        brandName: document.getElementById('setBrand').value.trim() || DEFAULT_SETTINGS.brandName,
+        heroTitle: document.getElementById('setTitle').value.trim() || DEFAULT_SETTINGS.heroTitle,
+        heroSubtitle: document.getElementById('setSubtitle').value.trim() || DEFAULT_SETTINGS.heroSubtitle,
+        earlyDate: document.getElementById('setEarlyDate').value.trim() || DEFAULT_SETTINGS.earlyDate,
+        earlyRate: Math.min(100, Math.max(50, Number(document.getElementById('setEarlyRate').value) || DEFAULT_SETTINGS.earlyRate)),
+        phone: document.getElementById('setPhone').value.trim() || DEFAULT_SETTINGS.phone,
+        lineId: document.getElementById('setLine').value.trim() || DEFAULT_SETTINGS.lineId,
+        address: document.getElementById('setAddress').value.trim() || DEFAULT_SETTINGS.address
+      };
+      saveJSON('w2027_settings', settings);
+      applySettings();
+      closeModal('adminModal');
+    });
+
+    document.getElementById('resetSettingsBtn').addEventListener('click', () => {
+      settings = { ...DEFAULT_SETTINGS };
+      saveJSON('w2027_settings', settings);
+      applySettings();
+      closeModal('adminModal');
+    });
+
+    // Registrations list modal
+    function openRegsModal() {
+      renderRegsList();
+      const modal = document.getElementById('regsModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    document.getElementById('openRegistrationsBtn').addEventListener('click', openRegsModal);
+    document.getElementById('viewAllRegsFromConfirmBtn').addEventListener('click', openRegsModal);
+    document.getElementById('closeRegsModal').addEventListener('click', () => closeModal('regsModal'));
+    document.getElementById('regsModal').addEventListener('click', (e) => {
+      if (e.target.id === 'regsModal') closeModal('regsModal');
+    });
+    document.getElementById('clearRegsBtn').addEventListener('click', () => {
+      registrations = [];
+      saveJSON('w2027_regs', registrations);
+      updateRegBadge();
+      renderRegsList();
+    });
+
+    // Escape key closes modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal('courseModal');
+        closeModal('adminModal');
+        closeModal('regsModal');
+      }
+    });
+
+    // =========================================================================
+    // 課程計劃資料 (Curriculum Plans)
+    // =========================================================================
+    const CURRICULUM_PLANS = {
+      'math-board': {
+        goal: '藉由策略桌遊與生活化任務，建立低中年級學生的數感、幾何空間概念與口語推理表達能力。',
+        competency: '數感運算・邏輯推理・合作溝通',
+        prereq: '國小 1–3 年級（具備基礎加減概念即可）',
+        output: '15 小時／自製邏輯關卡卡組與學習歷程單',
+        rows: [
+          { day: '1/25（一）\nDay 1', topic: '數字魔法與心算策略桌遊', activity: '破冰暖身 → 認識 10 的合成分解 → 分組體驗湊十牌卡與心算接龍競賽。', outcome: '完成「數字策略紀錄卡」與課堂口頭分享', materials: '撲克牌、計分籌碼、學習單' },
+          { day: '1/26（二）\nDay 2', topic: '平面與立體幾何積木挑戰', activity: '七巧板創意拼圖 → 視圖觀察（上視／前視）→ 限時立體建築任務。', outcome: '幾何空間視圖測繪圖與團隊作品拍照', materials: '七巧板、立方積木組、方格紙' },
+          { day: '1/27（三）\nDay 3', topic: '條件推理與偵探解謎任務', activity: '閱讀線索卡 → 學習「排除法」與表格整理 → 破解教室尋寶密碼。', outcome: '推理線索表格與解題步驟說明', materials: '偵探線索卡、白板筆、密碼鎖道具' },
+          { day: '1/28（四）\nDay 4', topic: '金錢換算與小小市集模擬', activity: '幣值換算練習 → 分組設計商店與定價 → 角色扮演買賣與找零挑戰。', outcome: '市集收支明細表與找零計算紀錄', materials: '教學模擬幣、商品價目卡、計算紙' },
+          { day: '1/29（五）\nDay 5', topic: '邏輯關卡發表會與結業頒獎', activity: '設計原創桌遊關卡 → 邀請同學互闖除錯 → 成果分享與結業證書頒發。', outcome: '原創桌遊規則卡一份與學習單總檢核', materials: '空白卡牌、色筆、結業證書' }
+        ]
+      },
+      'eng-drama': {
+        goal: '透過繪本共讀、自然發音節奏與角色扮演，培養孩子開口說英語的自信與情境表達能力。',
+        competency: '聽說表達・跨文化理解・創意演繹',
+        prereq: '國小 1–4 年級（不限英文程度，依班內分組引導）',
+        output: '15 小時／英語短劇成果影片與角色劇本單',
+        rows: [
+          { day: '1/25（一）\nDay 1', topic: '冬季繪本共讀與發音節奏', activity: '暖身歌曲 → 冬季主題繪本導讀 → 關鍵字閃卡遊戲與韻律朗讀。', outcome: '認識 15 個冬季核心單字與發音配對', materials: '冬季繪本、字彙閃卡、音檔設備' },
+          { day: '1/26（二）\nDay 2', topic: '生活情境對話與角色卡設計', activity: '點餐／打招呼句型演練 → 設計短劇角色性格 → 撰寫英文自我介紹。', outcome: '個人英文角色名牌與 3 句自我介紹', materials: '彩色卡紙、學習單、簽字筆' },
+          { day: '1/27（三）\nDay 3', topic: '短劇台詞排練與肢體表達', activity: '語調情緒訓練（開心／驚訝／生氣）→ 小組分鏡走位與台詞接力。', outcome: '完成小組劇本朗讀與動作標記', materials: '分組劇本、立牌標記' },
+          { day: '1/28（四）\nDay 4', topic: '英語配音挑戰與道具手作', activity: '動畫片段趣味配音 → 製作簡易頭套與背景板 → 完整彩排。', outcome: '配音練習紀錄與戲劇道具組', materials: '紙板、剪刀膠帶、美術用品' },
+          { day: '1/29（五）\nDay 5', topic: '成果小劇場錄影與家長分享', activity: '正式登台演出 → 錄製成果影片提供家長留念 → 頒發最佳表現獎。', outcome: '英語短劇演出與個人口說回饋表', materials: '簡易舞台背板、錄影設備、證書' }
+        ]
+      },
+      'scratch-ai': {
+        goal: '結合 Scratch 視覺化程式與基礎 AI 應用概念，引導高年級學生從設計邏輯到完成可遊玩的互動專題。',
+        competency: '運算思維・問題拆解・AI 素養與倫理',
+        prereq: '國小 4–6 年級（零程式基礎可，需熟悉滑鼠鍵盤操作）',
+        output: '30 小時／個人專屬互動小遊戲與企劃藍圖',
+        rows: [
+          { day: '1/25（一）\nDay 1', topic: '演算法概念與動畫角色設計', activity: '不插電指令遊戲 → Scratch 介面熟悉 → 角色移動、座標與迴圈動畫。', outcome: '會移動並說話的寒假主題小動畫', materials: '筆記型電腦、滑鼠、遊戲藍圖單' },
+          { day: '1/26（二）\nDay 2', topic: '條件判斷、變數與計分系統', activity: '學習「如果…那麼…」邏輯 → 建立分數／生命值變數 → 碰撞偵測。', outcome: '具備計分與勝負判斷的迷你闖關遊戲', materials: 'Scratch 專案範本、邏輯追蹤表' },
+          { day: '1/27（三）\nDay 3', topic: '認識 AI 辨識模型與互動指令', activity: '了解 AI 訓練資料與偏差概念 → 體驗圖像／姿勢／語音辨識互動模組。', outcome: 'AI 互動實驗紀錄與倫理討論摘要', materials: '筆電、視訊鏡頭／麥克風、討論卡' },
+          { day: '1/28（四）\nDay 4', topic: '專題遊戲開發與除錯工作坊', activity: '實作個人遊戲企劃 → 雙人互測找出 Bug → 美化音效、背景與難度曲線。', outcome: '完整可運行之專題遊戲 v1.0', materials: '音效素材庫、除錯檢核表' },
+          { day: '1/29（五）\nDay 5', topic: '遊戲博覽會試玩與作品簡報', activity: '製作 1 分鐘介紹簡報 → 攤位試玩交流 → 收集玩家回饋並頒獎。', outcome: '作品連結 QR Code 與學習歷程回饋', materials: '投影設備、玩家評分貼紙、證書' }
+        ]
+      },
+      'science-maker': {
+        goal: '強調「假設 → 實驗 → 觀察 → 結論」的科學探究流程，三天完成三項可帶回家的物理化學創客作品。',
+        competency: '探究實作・科學觀察・動手創客',
+        prereq: '國小 3–6 年級（對自然實驗與手作有興趣）',
+        output: '9 小時／萬花筒、結晶觀察瓶與氣壓動力車',
+        rows: [
+          { day: '2/1（一）\nDay 1', topic: '光影折射實驗與萬花筒結構', activity: '雷射／手電筒折射示範 → 討論鏡面角度與成像數量 → 組裝萬花筒。', outcome: '自製萬花筒成品與光路觀察紀錄', materials: '反射鏡片紙、紙筒、彩珠、護目鏡' },
+          { day: '2/2（二）\nDay 2', topic: '酸鹼變色化學魔術與結晶觀察', activity: '紫高麗菜汁指示劑測試 → 記錄檸檬酸／小蘇打變色變化 → 飽和溶液析晶。', outcome: '酸鹼檢驗色彩表與結晶觀察瓶', materials: '滴管、檢測試杯、紫高麗菜萃取液' },
+          { day: '2/3（三）\nDay 3', topic: '氣壓動力車組裝與距離競賽', activity: '作用力與反作用力原理 → 製作氣球動力車 → 調整車身重量進行距離測試。', outcome: '氣壓動力車與變因測試數據表', materials: '輕質車體板、吸管、氣球、捲尺' }
+        ]
+      },
+      'reading-writing': {
+        goal: '強化長文閱讀抓重點技巧與結構化寫作能力，在寒假初期快速銜接國小高年級與國中語文要求。',
+        competency: '閱讀理解・結構思考・抒情與論述寫作',
+        prereq: '國小 5–6 年級（建議自備慣用原子筆與紅筆）',
+        output: '6 小時／閱讀心智圖與教師精批短文一篇',
+        rows: [
+          { day: '1/21（四）\nDay 1', topic: '長文閱讀策略與心智圖拆解', activity: '預測法／關鍵句劃記 → 區分事實與觀點 → 練習將 600 字短文轉為心智圖。', outcome: '長文閱讀測驗解析與個人心智圖', materials: '精選讀本講義、螢光筆、空白圖紙' },
+          { day: '1/22（五）\nDay 2', topic: '五感描寫與文章結構布局', activity: '比較平淡句與畫面句 → 建立起承轉合大綱 → 完成《寒假裡的一道光》短文寫作。', outcome: '教師個別批改作文一篇與修辭清單', materials: '寫作稿紙、五感詞庫卡、學習單' }
+        ]
+      },
+      'junior-prep': {
+        goal: '針對國中生設計的核心學科診斷與預習營，透過系統化錯題分析建立下學期的讀書節奏與解題策略。',
+        competency: '自主學習・跨科整合・考科解題策略',
+        prereq: '國中 7–9 年級（分年級／程度彈性分組練習）',
+        output: '30 小時／個人錯題本與開學前讀書計畫表',
+        rows: [
+          { day: '1/25（一）\nDay 1', topic: '數學核心運算診斷與解題節奏', activity: '前測診斷弱點 → 強化代數／幾何常見陷阱 → 計時分段練習與檢討。', outcome: '數學弱點分析單與錯題重算紀錄', materials: '數學精選題本、計時器、紅藍筆' },
+          { day: '1/26（二）\nDay 2', topic: '英語閱讀素養長文與高頻文法', activity: '長篇閱讀掃讀技巧 → 核心時態／子句整理 → 素養題型實戰演練。', outcome: '高頻文法筆記頁與單字記憶清單', materials: '英語閱讀講義、文法對照表' },
+          { day: '1/27（三）\nDay 3', topic: '自然科圖表判讀與跨單元整合', activity: '座標圖與實驗數據解讀 → 常見錯誤觀念澄清 → 素養題組小組講解。', outcome: '圖表判讀技巧卡與實戰測驗單', materials: '自然圖表題組、學習單' },
+          { day: '1/28（四）\nDay 4', topic: '國文文言文攻略與作文立意', activity: '常見虛詞與斷句技巧 → 會考作文題目審題練習 → 結構與例證強化。', outcome: '文言關鍵字筆記與作文審題大綱', materials: '文言文選讀、作文範例講義' },
+          { day: '1/29（五）\nDay 5', topic: '模擬檢測、個別講評與讀書計畫', activity: '綜合模擬檢測 → 一對一錯題面談 → 規劃 2 月春節後至段考前讀書進度。', outcome: '模擬成績診斷與專屬開學讀書計畫表', materials: '模擬試卷、進度規劃表' }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 互動學習單資料 (Interactive Printable Worksheets)
+    // =========================================================================
+    const WORKSHEETS = {
+      'math-board': {
+        badge: '國小 1–3 年級 · 數理邏輯',
+        subtitle: '單元練習：數字規律、條件推理與小小市集找零',
+        blocks: [
+          {
+            type: 'mcq', id: 'm1',
+            title: '一、數字規律找一找（單選）',
+            prompt: '觀察數列：3、6、9、12、（  ）、18。請問括號裡應該填入哪一個數字？',
+            options: ['14', '15', '16', '17'],
+            answerIndex: 1,
+            explanation: '每個數字都比前一個多 3（3 的倍數），所以 12 + 3 = 15。'
+          },
+          {
+            type: 'fill', id: 'm2',
+            title: '二、小小市集找零任務（填空）',
+            prompt: '小明買了一本 38 元的筆記本和一枝 15 元的鉛筆，付給老闆一張 100 元鈔票。請問老闆要找回幾元？（請只填數字）',
+            answer: ['47'],
+            hint: '先算總價 38 + 15，再用 100 去減。',
+            explanation: '總價 38 + 15 = 53 元；100 - 53 = 47 元。'
+          },
+          {
+            type: 'match', id: 'm3',
+            title: '三、偵探條件配對',
+            prompt: '三隻動物排隊：小貓不在第一個、小狗排在最後一個、小兔站在小貓前面。請選出正確順序。',
+            pairs: [
+              { left: '第 1 個位置', right: '小兔', choices: ['小兔', '小貓', '小狗'] },
+              { left: '第 2 個位置', right: '小貓', choices: ['小兔', '小貓', '小狗'] },
+              { left: '第 3 個位置', right: '小狗', choices: ['小兔', '小貓', '小狗'] }
+            ],
+            explanation: '小狗最後 → 第 3 位；小貓不在第 1 位 → 第 2 位；剩下小兔在第 1 位。'
+          },
+          {
+            type: 'open', id: 'm4',
+            title: '四、小小設計師：發明一道邏輯謎題',
+            prompt: '請寫下一組你自己設計的數字規律或生活數學應用題，明天帶到課堂考考同學！',
+            rows: 3,
+            placeholder: '例如：2, 4, 8, ( ), 32… 或 小花有 50 元…'
+          },
+          {
+            type: 'sketch', id: 'm5',
+            title: '五、幾何圖形拼貼草圖區（紙本列印可手繪）',
+            prompt: '用 2 個三角形、1 個正方形、1 個圓形，畫出你心中最酷的寒假機器人。'
+          }
+        ]
+      },
+      'eng-drama': {
+        badge: '國小 1–4 年級 · 英語戲劇',
+        subtitle: 'Unit: Winter Break Story & Role-Play Card',
+        blocks: [
+          {
+            type: 'match', id: 'e1',
+            title: 'Part 1｜Winter Vocabulary Match（字彙配對）',
+            prompt: '請替每個英文單字選出正確的中文意思：',
+            pairs: [
+              { left: 'scarf', right: '圍巾', choices: ['圍巾', '手套', '雪人', '毛衣'] },
+              { left: 'snowman', right: '雪人', choices: ['圍巾', '手套', '雪人', '毛衣'] },
+              { left: 'gloves', right: '手套', choices: ['圍巾', '手套', '雪人', '毛衣'] },
+              { left: 'sweater', right: '毛衣', choices: ['圍巾', '手套', '雪人', '毛衣'] }
+            ],
+            explanation: 'scarf = 圍巾、snowman = 雪人、gloves = 手套、sweater = 毛衣。'
+          },
+          {
+            type: 'mcq', id: 'e2',
+            title: 'Part 2｜Daily Greeting（情境選擇）',
+            prompt: '在短劇中，你想邀請朋友一起堆雪人，哪一句最自然？',
+            options: ['Let’s make a snowman!', 'I am a table.', 'Where is my eraser?', 'Good night, class.'],
+            answerIndex: 0,
+            explanation: '「Let’s + 動詞」用來邀請對方一起做一件事。'
+          },
+          {
+            type: 'fill', id: 'e3',
+            title: 'Part 3｜Sentence Builder（完成句子）',
+            prompt: '填入正確的 be 動詞：It ____ very cold in winter.（請填 is / am / are）',
+            answer: ['is'],
+            hint: '主詞是單數的 It。',
+            explanation: '主詞為 It（天氣），搭配單數 be 動詞 is。'
+          },
+          {
+            type: 'open', id: 'e4',
+            title: 'Part 4｜My Character Card（短劇角色卡）',
+            prompt: '請用簡單的英文寫下你的角色名字、喜歡的冬季活動與一句登場台詞：',
+            rows: 4,
+            placeholder: 'Name: _______ / Hobby: I like _______ / Line: "Hello! ..."'
+          }
+        ]
+      },
+      'scratch-ai': {
+        badge: '國小 4–6 年級 · Scratch × AI',
+        subtitle: '單元練習：演算法邏輯與個人專題遊戲設計藍圖',
+        blocks: [
+          {
+            type: 'mcq', id: 's1',
+            title: '一、程式邏輯快問快答（單選）',
+            prompt: '在 Scratch 遊戲中，想讓「角色碰到金幣時，分數就加 1 分」，必須組合哪兩個觀念？',
+            options: ['背景顏色 與 聲音大小', '條件判斷（如果…那麼…）與 變數', '複製分身 與 隱藏清單', '停止全部 與 重新造型'],
+            answerIndex: 1,
+            explanation: '用「如果（碰到金幣）那麼」偵測事件，並用「分數變數改變 1」記錄成績。'
+          },
+          {
+            type: 'match', id: 's2',
+            title: '二、演算法積木功能配對',
+            prompt: '將每個程式概念與遊戲中的實際用途配對：',
+            pairs: [
+              { left: '重複無限次（Loop）', right: '持續偵測鍵盤操作與碰撞', choices: ['持續偵測鍵盤操作與碰撞', '記住剩餘生命值', '決定碰到炸彈要不要結束'] },
+              { left: '變數（Variable）', right: '記住剩餘生命值', choices: ['持續偵測鍵盤操作與碰撞', '記住剩餘生命值', '決定碰到炸彈要不要結束'] },
+              { left: '條件判斷（If-Else）', right: '決定碰到炸彈要不要結束', choices: ['持續偵測鍵盤操作與碰撞', '記住剩餘生命值', '決定碰到炸彈要不要結束'] }
+            ],
+            explanation: '迴圈負責持續檢查、變數負責儲存數值、條件判斷負責分支決策。'
+          },
+          {
+            type: 'mcq', id: 's3',
+            title: '三、AI 素養與倫理思考（單選）',
+            prompt: '如果你訓練了一個「辨識手勢」的 AI，但只拍了右手的照片，當玩家比左手時辨識不準。最可能的原因是？',
+            options: ['電腦螢幕太亮', '訓練資料多樣性不足，產生偏差', 'Scratch 版本太舊', '滑鼠電池沒電'],
+            answerIndex: 1,
+            explanation: 'AI 模型仰賴充足且多元的訓練資料；若缺少左手範例，預測準確度就會下降。'
+          },
+          {
+            type: 'open', id: 's4',
+            title: '四、我的專題遊戲設計藍圖',
+            prompt: '寫下你想在 Day 4 做出來的遊戲名稱、主角、獲勝／失敗條件，以及想加入的 AI 互動：',
+            rows: 4,
+            placeholder: '遊戲名稱：\n主角與目標：\n計分／過關條件：\nAI 互動構想：'
+          },
+          {
+            type: 'sketch', id: 's5',
+            title: '五、遊戲畫面介面草圖（UI Layout）',
+            prompt: '畫出你的遊戲舞台位置：主角起點、障礙物、得分顯示區與開始按鈕。'
+          }
+        ]
+      },
+      'science-maker': {
+        badge: '國小 3–6 年級 · 自然創客',
+        subtitle: '實驗紀錄單：酸鹼變色觀察與氣壓動力車變因測試',
+        blocks: [
+          {
+            type: 'match', id: 'c1',
+            title: '一、紫高麗菜汁指示劑預測',
+            prompt: '紫高麗菜汁原本是紫色的。滴入下列液體後，通常會偏什麼色系？',
+            pairs: [
+              { left: '檸檬汁（酸性）', right: '偏紅／粉紅色', choices: ['偏紅／粉紅色', '維持紫色', '偏藍／綠／黃色'] },
+              { left: '純水（中性）', right: '維持紫色', choices: ['偏紅／粉紅色', '維持紫色', '偏藍／綠／黃色'] },
+              { left: '小蘇打水（鹼性）', right: '偏藍／綠／黃色', choices: ['偏紅／粉紅色', '維持紫色', '偏藍／綠／黃色'] }
+            ],
+            explanation: '紫高麗菜中的花青素遇酸變紅、中性呈紫、遇鹼則偏藍綠。'
+          },
+          {
+            type: 'mcq', id: 'c2',
+            title: '二、氣壓動力車原理（單選）',
+            prompt: '氣球放開氣嘴後，空氣往「後面」噴出，車子卻往「前面」衝。這主要是應用哪一個原理？',
+            options: ['光的折射', '作用力與反作用力', '酸鹼中和', '靜電吸引'],
+            answerIndex: 1,
+            explanation: '噴出的空氣給車子一個大小相等、方向相反的反作用力，推動車身前進。'
+          },
+          {
+            type: 'fill', id: 'c3',
+            title: '三、變因控制思考（填空）',
+            prompt: '想測試「不同吸管粗細」會不會讓動力車跑得更遠，除了吸管粗細以外，其他條件（例如氣球大小、路面材質）都必須保持 ____ 。（填 2 個字）',
+            answer: ['相同', '一樣', '不變'],
+            hint: '公平實驗一次只能改變一個「操縱變因」。',
+            explanation: '其他條件為「控制變因」，必須保持相同／不變，實驗結果才公正可靠。'
+          },
+          {
+            type: 'open', id: 'c4',
+            title: '四、三次試跑數據紀錄與改良想法',
+            prompt: '記錄你的動力車三次測試距離（公分），並寫下下一次想改良的細節：',
+            rows: 3,
+            placeholder: '第 1 次：___ cm｜第 2 次：___ cm｜第 3 次：___ cm\n我覺得可以改良：'
+          },
+          {
+            type: 'sketch', id: 'c5',
+            title: '五、動力車構造設計圖',
+            prompt: '標出輪軸位置、氣球固定點與噴氣方向箭頭。'
+          }
+        ]
+      },
+      'reading-writing': {
+        badge: '國小 5–6 年級 · 閱讀寫作',
+        subtitle: '素養練習單：短文主旨拆解與五感寫作大綱',
+        blocks: [
+          {
+            type: 'mcq', id: 'r1',
+            title: '一、閱讀理解暖身（單選）',
+            prompt: '閱讀短句：「寒假第一個清晨，巷口豆漿店的蒸氣把玻璃擦出一層白霧，老闆笑著遞來冒著熱氣的燒餅，冷風好像也溫柔了一點。」這段文字主要運用了哪些感官描寫？',
+            options: ['只有聽覺', '視覺與觸覺（溫度感）', '只有嗅覺', '只有味覺'],
+            answerIndex: 1,
+            explanation: '「白霧、蒸氣」屬視覺，「熱氣、冷風、溫柔」則描寫了溫度觸覺。'
+          },
+          {
+            type: 'fill', id: 'r2',
+            title: '二、文章結構排序（填空）',
+            prompt: '我們在撰寫記敘文時，最經典的四段式架構稱為「起、承、____、合」。（請填 1 個字）',
+            answer: ['轉'],
+            hint: '故事的高潮、變化或轉折處。',
+            explanation: '起（開端）、承（發展）、轉（轉折高潮）、合（結尾收束）。'
+          },
+          {
+            type: 'open', id: 'r3',
+            title: '三、五感詞庫練習：描寫《寒假裡的一道光》',
+            prompt: '請分別用 1 句話寫下你在冬天早晨或返鄉時感受到的畫面、聲音與心情：',
+            rows: 4,
+            placeholder: '視覺（我看到）：\n聽覺（我聽到）：\n觸覺／嗅覺（我感覺／聞到）：\n心裡的想法：'
+          },
+          {
+            type: 'open', id: 'r4',
+            title: '四、我的段落大綱草稿',
+            prompt: '簡要寫下四段各想交代什麼內容，上課時老師會一對一協助你調整亮點：',
+            rows: 4,
+            placeholder: '起：\n承：\n轉：\n合：'
+          }
+        ]
+      },
+      'junior-prep': {
+        badge: '國中 7–9 年級 · 升學先修',
+        subtitle: '學科診斷練習單：核心運算、文法判讀與錯題檢討表',
+        blocks: [
+          {
+            type: 'fill', id: 'j1',
+            title: '一、數學核心運算暖身（填空）',
+            prompt: '解一元一次方程式：3x − 7 = 14，請問 x = ？（請只填數字）',
+            answer: ['7'],
+            hint: '先把 -7 移項到等號右邊變成 +7。',
+            explanation: '3x = 14 + 7 = 21，兩邊同除以 3，得 x = 7。'
+          },
+          {
+            type: 'mcq', id: 'j2',
+            title: '二、英語閱讀高頻文法（單選）',
+            prompt: 'Kevin ______ to Taipei with his family before Lunar New Year next week.',
+            options: ['go', 'went', 'will go', 'is going yesterday'],
+            answerIndex: 2,
+            explanation: '句尾時間副詞為 next week（未來時間），應選未來式 will go。'
+          },
+          {
+            type: 'mcq', id: 'j3',
+            title: '三、國文文言虛詞判讀（單選）',
+            prompt: '「學而時習之，不亦說乎？」句中的「說」字，在此處的讀音與意義為何？',
+            options: ['ㄕㄨㄛ，說話', 'ㄩㄝˋ，喜悅、高興', 'ㄕㄨㄟˋ，遊說', 'ㄊㄨㄛ，脫離'],
+            answerIndex: 1,
+            explanation: '「說」通「悅」，讀作 ㄩㄝˋ，意思是喜悅。'
+          },
+          {
+            type: 'open', id: 'j4',
+            title: '四、個人錯題檢討紀錄',
+            prompt: '請挑出一題最近最容易錯的題目，寫下「錯的原因（粗心／觀念／看不懂題幹）」與「下次解法」：',
+            rows: 3,
+            placeholder: '科目與題型：\n當時為什麼錯：\n正確解題關鍵：'
+          },
+          {
+            type: 'open', id: 'j5',
+            title: '五、開學前（2/11 前）寒假讀書計畫',
+            prompt: '寫下本週每天固定 2 個讀書時段與要完成的科目目標：',
+            rows: 3,
+            placeholder: '上午時段：\n下午／晚間時段：\n預計春節前完成的進度：'
+          }
+        ]
+      }
+    };
+
+    let activeCurriculumId = 'math-board';
+    let activeWorksheetId = 'math-board';
+    let wsShowKey = false;
+    let wsSaveTimer = null;
+
+    function wsStorageKey(courseId) {
+      return `w2027_ws_draft_${courseId}`;
+    }
+
+    function renderCurriculumTabs() {
+      const wrap = document.getElementById('curriculumTabs');
+      wrap.innerHTML = '';
+      COURSES.forEach(c => {
+        const active = c.id === activeCurriculumId;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', String(active));
+        btn.className = `px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border whitespace-nowrap transition-colors ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]' : 'bg-[var(--card)] border-[var(--border)] hover:bg-[var(--secondary)]'}`;
+        btn.textContent = c.title;
+        btn.addEventListener('click', () => {
+          activeCurriculumId = c.id;
+          renderCurriculumTabs();
+          renderCurriculum(c.id);
+        });
+        wrap.appendChild(btn);
+      });
+    }
+
+    function renderCurriculum(id) {
+      const c = COURSES.find(x => x.id === id) || COURSES[0];
+      const plan = CURRICULUM_PLANS[c.id];
+      if (!plan) return;
+
+      document.getElementById('currMeta').textContent = `${settings.brandName} · 2027 寒假班課程計劃｜${c.gradeLabel} · ${c.session} · ${c.time}`;
+      document.getElementById('currTitle').textContent = c.title;
+      document.getElementById('currGoal').textContent = plan.goal;
+      document.getElementById('currCompetency').textContent = plan.competency;
+      document.getElementById('currPrereq').textContent = plan.prereq;
+      document.getElementById('currOutput').textContent = plan.output;
+      document.getElementById('currFooterNote').textContent = `洽詢專線：${settings.phone} ｜ 官方 LINE：${settings.lineId}`;
+
+      const tbody = document.getElementById('currTableBody');
+      tbody.innerHTML = '';
+      plan.rows.forEach(r => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="py-3 pr-3 font-medium whitespace-pre-line tabular-nums text-xs sm:text-sm">${r.day}</td>
+          <td class="py-3 pr-3 font-semibold">${r.topic}</td>
+          <td class="py-3 pr-3 text-[var(--muted-foreground)] leading-relaxed">${r.activity}</td>
+          <td class="py-3 pr-3 text-xs sm:text-sm leading-relaxed">${r.outcome}</td>
+          <td class="py-3 text-xs text-[var(--muted-foreground)] leading-relaxed">${r.materials}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function exportCurriculumCSV() {
+      const c = COURSES.find(x => x.id === activeCurriculumId);
+      const plan = CURRICULUM_PLANS[activeCurriculumId];
+      if (!c || !plan) return;
+      const esc = (s) => `"${String(s).replace(/"/g, '""').replace(/\n/g, ' ')}"`;
+      const lines = [
+        [esc('課程名稱'), esc(c.title), esc('梯次'), esc(c.session), esc('時段'), esc(c.time)].join(','),
+        [esc('教學目標'), esc(plan.goal)].join(','),
+        [],
+        ['日期／堂次', '單元主題', '教學活動與重點', '評量／作品產出', '準備材料'].map(esc).join(','),
+        ...plan.rows.map(r => [r.day, r.topic, r.activity, r.outcome, r.materials].map(esc).join(','))
+      ];
+      const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `2027寒假班_課程計劃_${c.title}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function renderWorksheetTabs() {
+      const wrap = document.getElementById('worksheetTabs');
+      wrap.innerHTML = '';
+      COURSES.forEach(c => {
+        const active = c.id === activeWorksheetId;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', String(active));
+        btn.className = `px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium border whitespace-nowrap transition-colors ${active ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]' : 'bg-[var(--card)] border-[var(--border)] hover:bg-[var(--secondary)]'}`;
+        btn.textContent = c.title;
+        btn.addEventListener('click', () => {
+          activeWorksheetId = c.id;
+          wsShowKey = false;
+          document.getElementById('wsScoreBanner').classList.add('hidden');
+          document.getElementById('wsAnswerKey').classList.add('hidden');
+          document.getElementById('wsToggleKeyBtn').textContent = '顯示參考答案';
+          renderWorksheetTabs();
+          renderWorksheet(c.id);
+        });
+        wrap.appendChild(btn);
+      });
+    }
+
+    function readWsDraft(courseId) {
+      return loadJSON(wsStorageKey(courseId), { header: {}, answers: {}, note: '' });
+    }
+
+    function triggerSaveWsDraft() {
+      const status = document.getElementById('wsSaveStatus');
+      status.textContent = '儲存中…';
+      clearTimeout(wsSaveTimer);
+      wsSaveTimer = setTimeout(() => {
+        const draft = readWsDraft(activeWorksheetId);
+        draft.header = {
+          name: document.getElementById('wsStudentName').value,
+          grade: document.getElementById('wsStudentGrade').value,
+          date: document.getElementById('wsDate').value
+        };
+        draft.note = document.getElementById('wsTeacherNote').value;
+        saveJSON(wsStorageKey(activeWorksheetId), draft);
+        status.textContent = '已自動儲存';
+      }, 150);
+    }
+
+    function renderWorksheet(id) {
+      const c = COURSES.find(x => x.id === id) || COURSES[0];
+      const ws = WORKSHEETS[c.id];
+      if (!ws) return;
+      const draft = readWsDraft(c.id);
+
+      document.getElementById('wsBrandLine').textContent = `${settings.brandName} · 2027 寒假班學習單｜${ws.subtitle}`;
+      document.getElementById('wsTitle').textContent = c.title;
+      document.getElementById('wsBadge').textContent = ws.badge;
+      document.getElementById('wsStudentName').value = draft.header?.name || '';
+      document.getElementById('wsStudentGrade').value = draft.header?.grade || '';
+      document.getElementById('wsDate').value = draft.header?.date || '';
+      document.getElementById('wsTeacherNote').value = draft.note || '';
+
+      const body = document.getElementById('wsBody');
+      body.innerHTML = '';
+
+      ws.blocks.forEach(b => {
+        const sec = document.createElement('div');
+        sec.className = 'space-y-2.5';
+        sec.dataset.blockId = b.id;
+
+        const heading = `<h4 class="font-semibold text-sm sm:text-base">${b.title}</h4>`;
+        const prompt = b.prompt ? `<p class="text-sm text-[var(--muted-foreground)] leading-relaxed">${b.prompt}</p>` : '';
+
+        if (b.type === 'mcq') {
+          const savedVal = draft.answers?.[b.id];
+          const optsHtml = b.options.map((opt, idx) => `
+            <label class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--secondary)]/50 cursor-pointer text-sm transition-colors">
+              <input type="radio" name="ws_${b.id}" value="${idx}" ${savedVal === idx ? 'checked' : ''} class="accent-[var(--primary)]" />
+              <span>(${String.fromCharCode(65 + idx)}) ${opt}</span>
+            </label>
+          `).join('');
+          sec.innerHTML = `${heading}${prompt}<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${optsHtml}</div><div id="ws_fb_${b.id}" class="hidden text-xs rounded-lg px-3 py-2"></div>`;
+          sec.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', () => {
+              const d = readWsDraft(activeWorksheetId);
+              d.answers[b.id] = Number(radio.value);
+              saveJSON(wsStorageKey(activeWorksheetId), d);
+              document.getElementById('wsSaveStatus').textContent = '已自動儲存';
+            });
+          });
+        } else if (b.type === 'fill') {
+          const savedVal = draft.answers?.[b.id] || '';
+          sec.innerHTML = `
+            ${heading}${prompt}
+            <div class="flex flex-wrap items-center gap-2">
+              <input id="ws_in_${b.id}" type="text" value="${savedVal.replace(/"/g, '&quot;')}" placeholder="在此輸入答案..." class="w-full sm:w-64 px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+              ${b.hint ? `<span class="text-xs text-[var(--muted-foreground)]">提示：${b.hint}</span>` : ''}
+            </div>
+            <div id="ws_fb_${b.id}" class="hidden text-xs rounded-lg px-3 py-2"></div>
+          `;
+          sec.querySelector('input').addEventListener('input', (e) => {
+            const d = readWsDraft(activeWorksheetId);
+            d.answers[b.id] = e.target.value;
+            saveJSON(wsStorageKey(activeWorksheetId), d);
+            document.getElementById('wsSaveStatus').textContent = '已自動儲存';
+          });
+        } else if (b.type === 'match') {
+          const savedMap = draft.answers?.[b.id] || {};
+          const rowsHtml = b.pairs.map((p, idx) => `
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-3 py-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm">
+              <span class="font-medium">${idx + 1}. ${p.left}</span>
+              <select data-pair-idx="${idx}" class="px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--card)] text-sm sm:min-w-[180px]">
+                <option value="">請選擇配對項目…</option>
+                ${p.choices.map(ch => `<option value="${ch}" ${savedMap[idx] === ch ? 'selected' : ''}>${ch}</option>`).join('')}
+              </select>
+            </div>
+          `).join('');
+          sec.innerHTML = `${heading}${prompt}<div class="space-y-2">${rowsHtml}</div><div id="ws_fb_${b.id}" class="hidden text-xs rounded-lg px-3 py-2"></div>`;
+          sec.querySelectorAll('select').forEach(sel => {
+            sel.addEventListener('change', () => {
+              const d = readWsDraft(activeWorksheetId);
+              if (!d.answers[b.id]) d.answers[b.id] = {};
+              d.answers[b.id][sel.dataset.pairIdx] = sel.value;
+              saveJSON(wsStorageKey(activeWorksheetId), d);
+              document.getElementById('wsSaveStatus').textContent = '已自動儲存';
+            });
+          });
+        } else if (b.type === 'open') {
+          const savedVal = draft.answers?.[b.id] || '';
+          sec.innerHTML = `
+            ${heading}${prompt}
+            <textarea id="ws_in_${b.id}" rows="${b.rows || 3}" placeholder="${b.placeholder || ''}" class="w-full px-3 py-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"></textarea>
+          `;
+          const ta = sec.querySelector('textarea');
+          ta.value = savedVal;
+          ta.addEventListener('input', () => {
+            const d = readWsDraft(activeWorksheetId);
+            d.answers[b.id] = ta.value;
+            saveJSON(wsStorageKey(activeWorksheetId), d);
+            document.getElementById('wsSaveStatus').textContent = '已自動儲存';
+          });
+        } else if (b.type === 'sketch') {
+          const savedVal = draft.answers?.[b.id] || '';
+          sec.innerHTML = `
+            ${heading}${prompt}
+            <div class="rounded-xl border-2 border-dashed border-[var(--border)] bg-[var(--background)] p-4 min-h-[140px] flex flex-col justify-between gap-2">
+              <div class="text-xs text-[var(--muted-foreground)]">手繪作圖框（列印後可直接於紙上繪圖，也可於下方先記錄構想）</div>
+              <input id="ws_in_${b.id}" type="text" value="${savedVal.replace(/"/g, '&quot;')}" placeholder="構想備忘（選填）：例如顏色、零件配置…" class="w-full px-3 py-1.5 rounded-md border border-[var(--border)] bg-[var(--card)] text-xs sm:text-sm no-print" />
+            </div>
+          `;
+          sec.querySelector('input').addEventListener('input', (e) => {
+            const d = readWsDraft(activeWorksheetId);
+            d.answers[b.id] = e.target.value;
+            saveJSON(wsStorageKey(activeWorksheetId), d);
+            document.getElementById('wsSaveStatus').textContent = '已自動儲存';
+          });
+        }
+
+        body.appendChild(sec);
+      });
+
+      // Populate Reference Answer Key
+      const keyBody = document.getElementById('wsAnswerKeyBody');
+      keyBody.innerHTML = '';
+      ws.blocks.filter(b => b.explanation).forEach(b => {
+        const div = document.createElement('div');
+        let ansText = '';
+        if (b.type === 'mcq') ansText = `(${String.fromCharCode(65 + b.answerIndex)}) ${b.options[b.answerIndex]}`;
+        else if (b.type === 'fill') ansText = b.answer[0];
+        else if (b.type === 'match') ansText = b.pairs.map(p => `${p.left}→${p.right}`).join('；');
+        div.innerHTML = `<span class="font-semibold">${b.title}：</span><span class="font-medium">${ansText}</span> — <span class="text-[var(--muted-foreground)]">${b.explanation}</span>`;
+        keyBody.appendChild(div);
+      });
+    }
+
+    function checkWorksheetAnswers() {
+      const ws = WORKSHEETS[activeWorksheetId];
+      if (!ws) return;
+      const draft = readWsDraft(activeWorksheetId);
+      let gradable = 0;
+      let correct = 0;
+
+      ws.blocks.forEach(b => {
+        const fb = document.getElementById(`ws_fb_${b.id}`);
+        if (!fb) return;
+        let isRight = false;
+        let answered = false;
+
+        if (b.type === 'mcq') {
+          gradable++;
+          const v = draft.answers?.[b.id];
+          answered = typeof v === 'number';
+          isRight = v === b.answerIndex;
+        } else if (b.type === 'fill') {
+          gradable++;
+          const v = (draft.answers?.[b.id] || '').trim().toLowerCase();
+          answered = v.length > 0;
+          isRight = b.answer.some(a => a.toLowerCase() === v);
+        } else if (b.type === 'match') {
+          gradable++;
+          const map = draft.answers?.[b.id] || {};
+          answered = b.pairs.every((_, i) => Boolean(map[i]));
+          isRight = answered && b.pairs.every((p, i) => map[i] === p.right);
+        }
+
+        if (isRight) correct++;
+        fb.classList.remove('hidden', 'bg-[var(--success)]/12', 'text-[var(--success)]', 'bg-[var(--warning)]/12', 'text-[var(--warning)]', 'bg-[var(--error)]/12', 'text-[var(--error)]');
+        if (!answered) {
+          fb.className = 'text-xs rounded-lg px-3 py-2 bg-[var(--warning)]/12 text-[var(--warning)]';
+          fb.textContent = '這題尚未作答完成，完成後再檢查一次吧！';
+        } else if (isRight) {
+          fb.className = 'text-xs rounded-lg px-3 py-2 bg-[var(--success)]/12 text-[var(--success)]';
+          fb.textContent = `答對了！${b.explanation}`;
+        } else {
+          fb.className = 'text-xs rounded-lg px-3 py-2 bg-[var(--error)]/12 text-[var(--error)]';
+          fb.textContent = '再想想看喔！也可以點擊上方「顯示參考答案」查看解析。';
+        }
+      });
+
+      const banner = document.getElementById('wsScoreBanner');
+      banner.classList.remove('hidden');
+      const allRight = correct === gradable;
+      banner.innerHTML = `
+        <span>自動對答案結果：<strong class="tabular-nums">${correct} / ${gradable}</strong> 題正確 ${allRight ? '（全部答對，太棒了！）' : '（開放問答與手繪區由老師批改）'}</span>
+        <span class="text-xs text-[var(--muted-foreground)]">草稿已保存在本機瀏覽器</span>
+      `;
+    }
+
+    function printTarget(mode) {
+      document.body.classList.remove('print-curriculum', 'print-worksheet');
+      document.body.classList.add(mode === 'curriculum' ? 'print-curriculum' : 'print-worksheet');
+      window.print();
+    }
+    window.addEventListener('afterprint', () => {
+      document.body.classList.remove('print-curriculum', 'print-worksheet');
+    });
+
+    // Bind curriculum & worksheet controls
+    document.getElementById('exportCurriculumCsvBtn').addEventListener('click', exportCurriculumCSV);
+    document.getElementById('printCurriculumBtn').addEventListener('click', () => printTarget('curriculum'));
+    document.getElementById('currJumpWorksheetBtn').addEventListener('click', () => {
+      activeWorksheetId = activeCurriculumId;
+      wsShowKey = false;
+      document.getElementById('wsScoreBanner').classList.add('hidden');
+      document.getElementById('wsAnswerKey').classList.add('hidden');
+      document.getElementById('wsToggleKeyBtn').textContent = '顯示參考答案';
+      renderWorksheetTabs();
+      renderWorksheet(activeWorksheetId);
+      document.getElementById('worksheets').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('printWorksheetBtn').addEventListener('click', () => printTarget('worksheet'));
+    document.getElementById('wsCheckBtn').addEventListener('click', checkWorksheetAnswers);
+    document.getElementById('wsToggleKeyBtn').addEventListener('click', () => {
+      wsShowKey = !wsShowKey;
+      document.getElementById('wsAnswerKey').classList.toggle('hidden', !wsShowKey);
+      document.getElementById('wsToggleKeyBtn').textContent = wsShowKey ? '隱藏參考答案' : '顯示參考答案';
+    });
+    document.getElementById('wsResetBtn').addEventListener('click', () => {
+      saveJSON(wsStorageKey(activeWorksheetId), { header: {}, answers: {}, note: '' });
+      document.getElementById('wsScoreBanner').classList.add('hidden');
+      renderWorksheet(activeWorksheetId);
+    });
+    ['wsStudentName', 'wsStudentGrade', 'wsDate', 'wsTeacherNote'].forEach(id => {
+      document.getElementById(id).addEventListener('input', triggerSaveWsDraft);
+    });
+
+    // Modal jump buttons to plan & worksheet
+    document.getElementById('modalJumpPlanBtn').addEventListener('click', () => {
+      if (modalCourseId) {
+        activeCurriculumId = modalCourseId;
+        renderCurriculumTabs();
+        renderCurriculum(modalCourseId);
+      }
+      closeModal('courseModal');
+      document.getElementById('curriculum').scrollIntoView({ behavior: 'smooth' });
+    });
+    document.getElementById('modalJumpWsBtn').addEventListener('click', () => {
+      if (modalCourseId) {
+        activeWorksheetId = modalCourseId;
+        wsShowKey = false;
+        document.getElementById('wsScoreBanner').classList.add('hidden');
+        document.getElementById('wsAnswerKey').classList.add('hidden');
+        document.getElementById('wsToggleKeyBtn').textContent = '顯示參考答案';
+        renderWorksheetTabs();
+        renderWorksheet(modalCourseId);
+      }
+      closeModal('courseModal');
+      document.getElementById('worksheets').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Keep curriculum & worksheet header in sync when brand settings change
+    const origApplySettings = applySettings;
+    applySettings = function() {
+      origApplySettings();
+      renderCurriculum(activeCurriculumId);
+      renderWorksheet(activeWorksheetId);
+    };
+
+    // Initial render
+    applySettings();
+    renderCalendar();
+    renderCurriculumTabs();
+    renderCurriculum(activeCurriculumId);
+    renderWorksheetTabs();
+    renderWorksheet(activeWorksheetId);
+    updateRegBadge();
+  </script>
+</body>
+</html>
